@@ -1,0 +1,86 @@
+---
+title: "Scrolling Bar Chart"
+format:
+  closeread-html:
+    cr-page-layout: full-width
+---
+
+::: {.cr-section}
+
+## Scroll down to see the bars grow...
+
+::: {#cr-myplot}
+```{ojs}
+// 1. Closeread automatically injects "crTriggerProgress" matching your ID element: #cr-myplot
+// We add a fallback to 0 so it renders on load before scrolling begins.
+progress = typeof crTriggerProgress !== 'undefined' ? crTriggerProgress : 0;
+
+chart = {
+  const data = [
+    { name: "Category A", value: 80 },
+    { name: "Category B", value: 45 },
+    { name: "Category C", value: 95 },
+    { name: "Category D", value: 20 }
+  ];
+
+  const width = 600;
+  const height = 400;
+  const margin = { top: 20, right: 20, bottom: 30, left: 40 };
+
+  const x = d3.scaleBand()
+    .domain(data.map(d => d.name))
+    .range([margin.left, width - margin.right])
+    .padding(0.3);
+
+  const y = d3.scaleLinear()
+    .domain([0, 100])
+    .range([height - margin.bottom, margin.top]);
+
+  const svg = d3.create("svg")
+    .attr("viewBox", [0, 0, width, height])
+    .style("background-color", "#f9f9f9")
+    .style("border", "1px solid #ddd");
+
+  // Draw Bars scaled by our active progress variable
+  svg.append("g")
+    .attr("fill", "steelblue")
+    .selectAll("rect")
+    .data(data)
+    .join("rect")
+    .attr("x", d => x(d.name))
+    .attr("y", d => {
+      const targetY = y(d.value);
+      const baselineY = y(0);
+      return baselineY - (baselineY - targetY) * progress;
+    })
+    .attr("width", x.bandwidth())
+    .attr("height", d => (y(0) - y(d.value)) * progress);
+
+  // Add X Axis
+  svg.append("g")
+    .attr("transform", `translate(0,${height - margin.bottom})`)
+    .call(d3.axisBottom(x));
+
+  // Add Y Axis
+  svg.append("g")
+    .attr("transform", `translate(${margin.left},0)`)
+    .call(d3.axisLeft(y));
+
+  return svg.node();
+}
+```
+:::
+
+:::: {.progress-block}
+As you start scrolling down through this first paragraph, Closeread registers your movement. The bars will begin rising steadily from the baseline. @cr-myplot
+
+:::{.cr-story focus-on="cr-myplot"}
+Keep scrolling downward. Because we are explicitly focusing on our plot container, the graphic tracks your trackpad or scroll wheel perfectly. @cr-myplot
+:::
+
+:::{.cr-story focus-on="cr-myplot"}
+By the time you reach this final block of text, the bars reach 100% of their actual data value limits. @cr-myplot
+:::
+::::
+
+:::
