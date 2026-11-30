@@ -8,6 +8,7 @@ cr-style:
 css: Wesite_Style.css
 ---
 
+<<<<<<< HEAD
 
 :::{.cr-section layout="center"}
 
@@ -56,6 +57,12 @@ The Food Hub is a program of the Union-Snyder Community Action Agency operating 
 <div style="font-family:'Impact';font-size: 100px;">
 Food insecurity in Lewisburg?
 </div>
+=======
+:::{.cr-section layout="center"}
+
+:::{focus-on="cr-both"}
+### Food insecurity in Lewisburg?
+>>>>>>> dac1f67b707eebbac077fd07fe62b7bca861b3a2
 
 <div style="font-family: 'Gill Sans';">
 According to Census Reports, 20.8% of people in the Lewisburg Borough fall below the poverty line, which is almost double the US poverty rate.
@@ -111,19 +118,50 @@ About the Garden:
 ![](jpg/gardenphoto1.jpg)
 :::
 :::
-:::
 
 
-
+<<<<<<< HEAD
 :::{.cr-section layout="center"}
 <div style="font-family: 'Impact'; font-size: 100px">
 Student Involvment 
 </div>
 :::
+=======
+:::{focus-on="cr-both"}
+
+### Food Hub 
+The Morrow Farm and Lewisburg Community Garden make up 18.37% of total donations to the Food Hub, and 45% of the donations from farms and markets.
+
+- 3,748 lbs of produce was donated by Morrow Farm in 2025
+- 1,397 lbs of produce was donated by Lewisburg Community Garden in 2025
+
+Link to the Union Snyder Food: Hubhttps://www.union-snydercaa.org/foodhub
+
+
+The Food Hub is a program of the Union-Snyder Community Action Agency operating out of Miller Center for Recreation & Wellness’ Cornerstone Kitchen. The Food Hub is an innovative and flexible solution to local food insecurity as it re-distributes food donations from the community to the various food access programs in Union and Snyder counties as well as to individuals in emergency need of food, who, for a variety of reasons, may not be able to access the other food resources in the area.
+
+https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/ 
+https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping/ 
+
+
+::: {layout-ncol=2}
+![](jpg/foodhub1.jpg)
+
+![](jpg/foodhub2.jpg)
+:::
+:::
+
+
+:::{focus-on="cr-both"}
+
+### Get involved at the farm with:
+>>>>>>> dac1f67b707eebbac077fd07fe62b7bca861b3a2
 
 ::: {layout-ncol=2}
 
 :::{#Involvment .cr-section layout="overlay-center"}
+
+
 
 :::{focus-on="cr-full1"}
 <div style="font-family: 'Gill Sans';">
