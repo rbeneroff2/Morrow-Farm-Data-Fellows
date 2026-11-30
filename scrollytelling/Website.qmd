@@ -1,25 +1,47 @@
 ---
-title: "Website"
+title: "Morrow Farm and the Lewisburg Garden"
 format: closeread-html
-
+cr-style:
+      section-background-color: "#8FBC8B"
+      narrative-background-color-sidebar: "#8FBC8B"
+  
+css: Wesite_Style.css
 ---
+
+
 :::{.cr-section layout="center"}
 
-:::{focus-on="cr-both"}
-
-### Food Hub 
+<div class="hero-header">
+  <h1>MORROW FARM</h1>
+  <p>Creating change through growth</p>
+</div>
+ 
+<div style="text-align: center; position: relative; top: -500px;">
+  <img src="seed.png" 
+       style="width: 130px; height: auto;">
+</div>
+:::
+:::{.cr-section layout="center"}
+<div style="font-family:'Impact';font-size: 100px;">
+Food Hub
+</div>
+<div style="font-family: 'Gill Sans';">
 The Morrow Farm and Lewisburg Community Garden make up 18.37% of total donations to the Food Hub, and 45% of the donations from farms and markets.
 
 - 3,748 lbs of produce was donated by Morrow Farm in 2025
 - 1,397 lbs of produce was donated by Lewisburg Community Garden in 2025
 
-Link to the Union Snyder Food: Hubhttps://www.union-snydercaa.org/foodhub
+[Union-Snyder Food Hub](https://www.union-snydercaa.org/foodhub)
 
 
 The Food Hub is a program of the Union-Snyder Community Action Agency operating out of Miller Center for Recreation & Wellness’ Cornerstone Kitchen. The Food Hub is an innovative and flexible solution to local food insecurity as it re-distributes food donations from the community to the various food access programs in Union and Snyder counties as well as to individuals in emergency need of food, who, for a variety of reasons, may not be able to access the other food resources in the area.
 
-https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/ 
-https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping/ 
+[Lewisburg Food Insecurity](https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/)
+
+
+[PA Hunger Mapping](https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping/) 
+
+</div>
 
 
 ::: {layout-ncol=2}
@@ -29,37 +51,51 @@ https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping
 :::
 :::
 
+:::{.cr-section layout="center"}
 :::{focus-on="cr-both"}
-### Food insecurity in Lewisburg?
+<div style="font-family:'Impact';font-size: 100px;">
+Food insecurity in Lewisburg?
+</div>
 
+<div style="font-family: 'Gill Sans';">
 According to Census Reports, 20.8% of people in the Lewisburg Borough fall below the poverty line, which is almost double the US poverty rate.
 
 
 - For children under 18, the poverty rate is 35%, and for Senior Citizens the poverty rate is 19%.
 - 1 in 8 children in Union County are food insecure according to research from the Central PA Food Bank
 - Across the Snyder, Union, and Northumberland counties, more than 22,000 individuals did not know when their next meal would come in 2022.
+
+</div>
+:::
 :::
 
+:::{.cr-section layout="center"}
 :::{focus-on="cr-both"}
-### Bucknell Morrow Farm
 
+<div style="font-family:'Impact';font-size: 100px;">
+Bucknell Morrow Farm
+</div>
 
-Bucknell Morrow Farm:
+<div style="font-family: 'Gill Sans';">
 
-The Morrow Farm employs year-round regenerative agricultural practices to promote transformative educational opportunities, produce abundant nutritious foods, and foster student health and well-being. 
+- The Morrow Farm employs year-round regenerative agricultural practices to promote transformative educational opportunities, produce abundant nutritious foods, and foster student health and well-being. 
 
-The farm strives to be a welcoming and inclusive space where students, faculty, staff and community members collaborate through active, hands-on learning, cultivating tomorrow’s leaders for a more just and resilient food system.
+- The farm strives to be a welcoming and inclusive space where students, faculty, staff and community members collaborate through active, hands-on learning, cultivating tomorrow’s leaders for a more just and resilient food system.
 
 ![](jpg/farmphoto1.png){width=100%}
 https://bucknellian.net/133865/news/bucknell-farm-to-host-annual-earth-day-fest-event/ 
 
+</div>
+:::
 :::
 
-
+:::{.cr-section layout="center"}
 :::{focus-on="cr-both"}
-### Lewisburg Community Garden
+<div style="font-family:'Impact';font-size: 100px;">
+Lewisburg Community Garden
+</div>
 
-
+<div style="font-family: 'Gill Sans';">
 The Lewisburg Community Garden is a joint project between Bucknell University and the Borough of Lewisburg. The Borough provides land at North Water Street and St. Anthony Street. 
 
 About the Garden: 
@@ -68,6 +104,7 @@ About the Garden:
 - Approximately 2,000 lbs. of produce each year are donated from the graden to local food pantries and hot meal programs from just half an acre of land.
 - The garden uses a sliding-scale rent system, allowing families with limited financial resources to access plots while those with greater financial flexibility help offset the cost.
 
+</div>
 ::: {layout-ncol=2}
 ![](jpg/gardenphoto_1.jpg)
 
@@ -78,33 +115,38 @@ About the Garden:
 
 
 
-:::{focus-on="cr-both"}
-
-### Students get involved at the farm with:
+:::{.cr-section layout="center"}
+<div style="font-family: 'Impact'; font-size: 100px">
+Student Involvment 
+</div>
+:::
 
 ::: {layout-ncol=2}
 
-:::{.cr-section layout="overlay-center"}
+:::{#Involvment .cr-section layout="overlay-center"}
 
 :::{focus-on="cr-full1"}
+<div style="font-family: 'Gill Sans';">
 ### Farm Hours - hands-on volunteering: 
 - Offered four evenings per week during fall and spring semesters, and once weekly in summer.
 - Students volunteer alongside Farm staff and community members, learning practical farming skills.
 - Student Farmers also practice leading and teaching volunteers.
 - The 2025 - 2026 report records 88 sessions, totaling approximately 264 hours of programming.
-
+</div>
 :::
 
 :::{focus-on="cr-full2"}
+<div style="font-family: 'Gill Sans';">
 ### Plot rentals:
 - The Lewisburg Community Garden offers individual growing spaces to community members.
 - Renters receive support from Farm and Garden staff and students, with access to tools, compost, and seeds.
 - The Garden supports food security and sustainable gardening; more than 30 plots are rented each year.
 - The Community Garden was established in 2012.
-
+</div>
 :::
 
 :::{focus-on="cr-full3"}
+<div style="font-family: 'Gill Sans';">
 ### U-pick: 
 
 - Started in Fall 2025: the Farm established a dedicated self-harvesting section.
@@ -115,23 +157,24 @@ U-Pick Section available:
 - 2025: Fall semester -> End of october
 - 2026: April 15 -> End of october
 
-
+</div>
 :::
 
 :::{#cr-full1}
-![](jpg/Farmhrs.jpg){.full-img}
+![](jpg/Farmhrs.jpg){width=100% style="margin-top:-700px;"}
 
 :::
 
 :::{#cr-full2}
-![](jpg/Plotrentals.jpg){.full-img}
+![](jpg/Plotrentals.jpg){width=100% style="margin-top:-700px;"}
 
 :::
 
 :::{#cr-full3}
 ![](jpg/Upick.jpg){width=100%}
-
 :::
 
+:::{#cr-Timeline}
+![](png/Vine.png){.full-img}
 :::
-
+:::

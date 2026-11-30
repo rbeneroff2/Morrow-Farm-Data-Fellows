@@ -1,0 +1,32 @@
+.hero-header {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.hero-header h1 {
+  font-size: 130px;
+  font-weight: 900;
+  font-family: "Dancing Script", Serif;
+  margin-bottom: 20px;
+}
+
+.hero-header p {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.cr-narrative p,
+.cr-narrative h1,
+.cr-narrative h2,
+.cr-narrative h3,
+.cr-narrative li {
+    font-family: "IM Fell English", Sans-Serif;
+}
+
+#Involvment img {
+  min-height: 100vh;
+}
+
+#Involvment img.full-img {
+  object-fit: center;
+}
