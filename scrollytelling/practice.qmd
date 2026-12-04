@@ -1,0 +1,348 @@
+
+---
+title: "practice"
+format: closeread-html
+cr-style:
+      section-background-color: "#8FBC8B"
+      narrative-background-color-sidebar: "#8FBC8B"
+  
+css: Wesite_Style.css
+---
+
+:::{.cr-section layout="center"}
+
+<div class="hero-header">
+  <h1>MORROW FARM</h1>
+  <p>Creating change through growth</p>
+</div>
+ 
+<div style="text-align: center; position: relative; top: -500px;">
+  <img src="seed.png" 
+       style="width: 130px; height: auto;">
+</div>
+
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<div style="font-family:'Impact';font-size: 100px;">
+Food Hub
+</div>
+
+<div style="font-family: 'Gill Sans';">
+The Morrow Farm and Lewisburg Community Garden make up 18.37% of total donations to the Food Hub, and 45% of the donations from farms and markets.
+
+- 3,748 lbs of produce was donated by Morrow Farm in 2025
+- 1,397 lbs of produce was donated by Lewisburg Community Garden in 2025
+
+[Union-Snyder Food Hub](https://www.union-snydercaa.org/foodhub)
+
+The Food Hub is a program of the Union-Snyder Community Action Agency operating out of Miller Center for Recreation & Wellness’ Cornerstone Kitchen. The Food Hub is an innovative and flexible solution to local food insecurity as it re-distributes food donations from the community to the various food access programs in Union and Snyder counties as well as to individuals in emergency need of food, who, for a variety of reasons, may not be able to access the other food resources in the area.
+
+[Lewisburg Food Insecurity](https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/)
+
+[PA Hunger Mapping](https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping/)
+</div>
+
+::: {layout-ncol=2}
+![](jpg/foodhub1.jpg)
+
+![](jpg/foodhub2.jpg)
+:::
+
+:::
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<div style="font-family:'Impact';font-size: 100px;">
+Food insecurity in Lewisburg?
+</div>
+
+<div style="font-family: 'Gill Sans';">
+According to Census Reports, 20.8% of people in the Lewisburg Borough fall below the poverty line, which is almost double the US poverty rate.
+
+- For children under 18, the poverty rate is 35%, and for Senior Citizens the poverty rate is 19%.
+- 1 in 8 children in Union County are food insecure according to research from the Central PA Food Bank
+- Across the Snyder, Union, and Northumberland counties, more than 22,000 individuals did not know when their next meal would come in 2022.
+</div>
+
+:::
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<div style="font-family:'Impact';font-size: 100px;">
+Bucknell Morrow Farm
+</div>
+
+<div style="font-family: 'Gill Sans';">
+
+- The Morrow Farm employs year-round regenerative agricultural practices to promote transformative educational opportunities, produce abundant nutritious foods, and foster student health and well-being. 
+
+- The farm strives to be a welcoming and inclusive space where students, faculty, staff and community members collaborate through active, hands-on learning, cultivating tomorrow’s leaders for a more just and resilient food system.
+
+![](jpg/farmphoto1.png){width=100%}
+https://bucknellian.net/133865/news/bucknell-farm-to-host-annual-earth-day-fest-event/ 
+
+</div>
+:::
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<div style="font-family:'Impact';font-size: 100px;">
+Lewisburg Community Garden
+</div>
+
+<div style="font-family: 'Gill Sans';">
+The Lewisburg Community Garden is a joint project between Bucknell University and the Borough of Lewisburg. The Borough provides land at North Water Street and St. Anthony Street. 
+
+About the Garden: 
+
+- Half the garden is rented to community members for individual, family, or collective plots, while the other half is volunteer-cultivated to grow organic produce for local food access programs.
+- Approximately 2,000 lbs. of produce each year are donated from the garden to local food pantries and hot meal programs from just half an acre of land.
+- The garden uses a sliding-scale rent system, allowing families with limited financial resources to access plots while those with greater financial flexibility help offset the cost.
+</div>
+
+::: {layout-ncol=2}
+![](jpg/gardenphoto_1.jpg)
+
+![](jpg/gardenphoto1.jpg)
+:::
+
+:::
+:::
+
+:::{.cr-section layout="center"}
+<div style="font-family: 'Impact'; font-size: 100px">
+Student Involvement 
+</div>
+:::
+
+:::{#Involvment .cr-section layout="overlay-center"}
+
+:::{focus-on="cr-full1"}
+<div style="font-family: 'Gill Sans';">
+### Farm Hours - hands-on volunteering: 
+- Offered four evenings per week during fall and spring semesters, and once weekly in summer.
+- Students volunteer alongside Farm staff and community members, learning practical farming skills.
+- Student Farmers also practice leading and teaching volunteers.
+- The 2025 - 2026 report records 88 sessions, totaling approximately 264 hours of programming.
+</div>
+:::
+
+:::{focus-on="cr-full2"}
+<div style="font-family: 'Gill Sans';">
+### Plot rentals:
+- The Lewisburg Community Garden offers individual growing spaces to community members.
+- Renters receive support from Farm and Garden staff and students, with access to tools, compost, and seeds.
+- The Garden supports food security and sustainable gardening; more than 30 plots are rented each year.
+- The Community Garden was established in 2012.
+</div>
+:::
+
+:::{focus-on="cr-full3"}
+<div style="font-family: 'Gill Sans';">
+### U-pick: 
+
+- Started in Fall 2025: the Farm established a dedicated self-harvesting section.
+- Students and community members can pick seasonal vegetables, berries, and cut flowers.
+- First-year students had already experienced berry picking and bouquet-making through orientation tours since 2023, before the dedicated section was established.
+
+U-Pick Section available:
+- 2025: Fall semester -> End of october
+- 2026: April 15 -> End of october
+
+</div>
+:::
+
+:::{#cr-full1}
+![](jpg/Farmhrs.jpg){width=100% style="margin-top:-700px;"}
+:::
+
+:::{#cr-full2}
+![](jpg/Plotrentals.jpg){width=100% style="margin-top:-700px;"}
+:::
+
+:::{#cr-full3}
+![](jpg/Upick.jpg){width=100%}
+:::
+
+:::{#cr-Timeline}
+![](png/Vine.png){.full-img}
+:::
+
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<style>
+.acad { font-family: 'Gill Sans', sans-serif; color: #1f3a1f; }
+.acad h2 { font-family: 'Impact'; font-size: 100px; margin: 0 0 4px; line-height: 1; }
+.acad .sub { font-size: 20px; margin-bottom: 24px; }
+
+/* big stats */
+.stats { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+.stat { flex: 1; min-width: 150px; background: rgba(255,255,255,.55); border-radius: 16px; padding: 18px; text-align: center; }
+.stat b { display: block; font-family: 'Impact'; font-size: 56px; color: #2F4F2F; line-height: 1; }
+.stat span { font-size: 16px; }
+
+/* enrollment bars */
+.bar-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 16px; }
+.bar-row .yr { width: 90px; font-weight: bold; }
+.bar-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
+.bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; white-space: nowrap; font-size: 15px; }
+
+/* departments */
+.dept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
+.dept { background: rgba(255,255,255,.55); border-radius: 16px; padding: 16px; }
+.dept .ico { font-size: 36px; }
+.dept h3 { margin: 4px 0 8px; font-size: 20px; }
+.chip { display: inline-block; background: #2F4F2F; color: #fff; border-radius: 20px; padding: 3px 10px; margin: 3px 3px 0 0; font-size: 13px; }
+</style>
+
+<div class="acad">
+
+<h2>In the Classroom</h2>
+<div class="sub">All three colleges: Arts & Sciences, Engineering, Management</div>
+
+<div class="stats">
+  <div class="stat"><b>6,900+</b><span>students since 2018</span></div>
+  <div class="stat"><b>233</b><span>courses</span></div>
+  <div class="stat"><b>3</b><span>colleges</span></div>
+</div>
+
+<div>
+  <div class="bar-row"><div class="yr">2022–23</div><div class="bar-track"><div class="bar" style="width:84%">42 courses · 1,162 students</div></div></div>
+  <div class="bar-row"><div class="yr">2023–24</div><div class="bar-track"><div class="bar" style="width:100%">52 courses · 1,380 students</div></div></div>
+  <div class="bar-row"><div class="yr">2024–25</div><div class="bar-track"><div class="bar" style="width:80%">53 courses · 1,099 students</div></div></div>
+  <div class="bar-row"><div class="yr">2025–26</div><div class="bar-track"><div class="bar" style="width:71%">43 courses · 977 students</div></div></div>
+</div>
+
+<div class="dept-grid">
+  <div class="dept"><div class="ico">🐝</div><h3>Biology</h3>
+    <span class="chip">Soil Health</span><span class="chip">Camera Traps</span><span class="chip">Entomology</span><span class="chip">Beekeeping</span></div>
+  <div class="dept"><div class="ico">🧪</div><h3>Chemistry</h3>
+    <span class="chip">5-year nutrient density study</span></div>
+  <div class="dept"><div class="ico">⚙️</div><h3>Engineering</h3>
+    <span class="chip">Hoophouse automation</span><span class="chip">Ride-on harvester</span><span class="chip">Compost systems</span><span class="chip">Living fences</span></div>
+  <div class="dept"><div class="ico">📊</div><h3>Management</h3>
+    <span class="chip">Crop budgeting</span><span class="chip">$2,000 raised to start the Garden</span></div>
+  <div class="dept"><div class="ico">🌍</div><h3>Environmental Studies & Humanities</h3>
+    <span class="chip">GIS mapping</span><span class="chip">Mushroom inoculation</span><span class="chip">Haudenosaunee seed keeping</span><span class="chip">Ancient crops</span></div>
+  <div class="dept"><div class="ico">🎵</div><h3>Music</h3>
+    <span class="chip">Voice performance at Earth Day Fest</span></div>
+</div>
+
+</div>
+
+:::
+:::
+
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<style>
+.acad { font-family: 'Gill Sans', sans-serif; color: #1f3a1f; }
+.acad h2 { font-family: 'Impact'; font-size: 100px; margin: 0 0 4px; line-height: 1; }
+.acad .sub { font-size: 20px; margin-bottom: 24px; }
+
+/* big stats */
+.stats { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+.stat { flex: 1; min-width: 150px; background: rgba(255,255,255,.55); border-radius: 16px; padding: 18px; text-align: center; }
+.stat b { display: block; font-family: 'Impact'; font-size: 56px; color: #2F4F2F; line-height: 1; }
+.stat span { font-size: 16px; }
+
+/* enrollment bars */
+.bar-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 16px; }
+.bar-row .yr { width: 90px; font-weight: bold; }
+.bar-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
+.bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; white-space: nowrap; font-size: 15px; }
+
+/* departments */
+.dept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
+.dept { background: rgba(255,255,255,.55); border-radius: 16px; padding: 16px; }
+.dept .ico { font-size: 36px; }
+.dept h3 { margin: 4px 0 8px; font-size: 20px; }
+.chip { display: inline-block; background: #2F4F2F; color: #fff; border-radius: 20px; padding: 3px 10px; margin: 3px 3px 0 0; font-size: 13px; }
+</style>
+
+<div class="acad">
+
+<h2>In the Classroom</h2>
+<div class="sub">All three colleges: Arts &amp; Sciences, Engineering, Management</div>
+
+<div class="stats">
+<div class="stat"><b>6,900+</b><span>students since 2018</span></div>
+<div class="stat"><b>233</b><span>courses</span></div>
+<div class="stat"><b>3</b><span>colleges</span></div>
+</div>
+
+<div>
+<div class="bar-row"><div class="yr">2022–23</div><div class="bar-track"><div class="bar" style="width:84%">42 courses · 1,162 students</div></div></div>
+<div class="bar-row"><div class="yr">2023–24</div><div class="bar-track"><div class="bar" style="width:100%">52 courses · 1,380 students</div></div></div>
+<div class="bar-row"><div class="yr">2024–25</div><div class="bar-track"><div class="bar" style="width:80%">53 courses · 1,099 students</div></div></div>
+<div class="bar-row"><div class="yr">2025–26</div><div class="bar-track"><div class="bar" style="width:71%">43 courses · 977 students</div></div></div>
+</div>
+
+<div class="dept-grid">
+<div class="dept"><div class="ico">🐝</div><h3>Biology</h3><span class="chip">Soil Health</span><span class="chip">Camera Traps</span><span class="chip">Entomology</span><span class="chip">Beekeeping</span></div>
+<div class="dept"><div class="ico">🧪</div><h3>Chemistry</h3><span class="chip">5-year nutrient density study</span></div>
+<div class="dept"><div class="ico">⚙️</div><h3>Engineering</h3><span class="chip">Hoophouse automation</span><span class="chip">Ride-on harvester</span><span class="chip">Compost systems</span><span class="chip">Living fences</span></div>
+<div class="dept"><div class="ico">📊</div><h3>Management</h3><span class="chip">Crop budgeting</span><span class="chip">$2,000 raised to start the Garden</span></div>
+<div class="dept"><div class="ico">🌍</div><h3>Environmental Studies &amp; Humanities</h3><span class="chip">GIS mapping</span><span class="chip">Mushroom inoculation</span><span class="chip">Haudenosaunee seed keeping</span><span class="chip">Ancient crops</span></div>
+<div class="dept"><div class="ico">🎵</div><h3>Music</h3><span class="chip">Voice performance at Earth Day Fest</span></div>
+</div>
+
+</div>
+
+:::
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<div class="acad">
+
+<h2>Student Farmers</h2>
+<div class="sub">Paid undergraduate leaders, in the field every week</div>
+
+<div class="stats">
+<div class="stat"><b>100s</b><span>of paid Student Farmers</span></div>
+<div class="stat"><b>5</b><span>specializations to choose from</span></div>
+<div class="stat"><b>6+</b><span>majors represented</span></div>
+</div>
+
+<div style="font-family:'Impact';font-size:32px;margin:8px 0;">What they do</div>
+<div class="dept-grid">
+<div class="dept"><div class="ico">🧭</div><h3>Lead Tours</h3><span class="chip">First-Year Orientation</span><span class="chip">Foundation Seminars</span></div>
+<div class="dept"><div class="ico">🧑‍🌾</div><h3>Direct Volunteers</h3><span class="chip">Lead volunteer groups</span></div>
+<div class="dept"><div class="ico">⏱️</div><h3>Supervise Farm Hours</h3><span class="chip">Evening sessions</span></div>
+<div class="dept"><div class="ico">📋</div><h3>Plan the Farm</h3><span class="chip">Assist with farm planning</span></div>
+</div>
+
+<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">Pick a specialty</div>
+<div class="dept-grid">
+<div class="dept"><div class="ico">🐝</div><h3>Beekeeping</h3><span class="chip">with Dr. Beth Capaldi</span></div>
+<div class="dept"><div class="ico">💧</div><h3>Irrigation</h3></div>
+<div class="dept"><div class="ico">♻️</div><h3>Composting</h3></div>
+<div class="dept"><div class="ico">🐛</div><h3>Pest Management</h3></div>
+<div class="dept"><div class="ico">🧺</div><h3>Harvest Operations</h3></div>
+</div>
+
+<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">Majors across campus</div>
+<div>
+<span class="chip">Biology</span><span class="chip">Environmental Studies</span><span class="chip">Civil &amp; Environmental Engineering</span><span class="chip">Animal Behavior</span><span class="chip">Management</span><span class="chip">International Relations</span>
+</div>
+
+</div>
+
+:::
+:::
