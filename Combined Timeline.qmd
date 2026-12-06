@@ -1,11 +1,22 @@
 ---
 title: "Combined Timeline"
 format: closeread-html
+cr-style:
+      section-background-color: "#8FBC8B"
+      narrative-background-color-sidebar: "#8FBC8B"
+  
+css: Wesite_Style.css
 ---
 
+:::{.cr-section layout="center"}
+
+<div class="hero-header">
+  <h1 style="font-size: 80px !important; text-align: center !important; font-family: 'Impact', sans-serif !important;">MORROW FARM & LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE</h1>
+</div>
+
+:::
 :::{focus-on="cr-both"}
 
-### Lewisburg Community Garden and Morrow Farm Combined Timeline
 ::: {layout-ncol=2}
 
 

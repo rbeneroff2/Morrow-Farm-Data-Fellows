@@ -1,592 +1,343 @@
-
 ---
 title: "practice"
 format: closeread-html
-cr-style:
-      section-background-color: "#8FBC8B"
-      narrative-background-color-sidebar: "#8FBC8B"
-  
-css: Wesite_Style.css
 ---
 
 :::{.cr-section layout="center"}
 
-<div class="hero-header">
-  <h1>MORROW FARM</h1>
-  <p>Creating change through growth</p>
-</div>
- 
-<div style="text-align: center; position: relative; top: -500px;">
-  <img src="seed.png" 
-       style="width: 130px; height: auto;">
+<div style="text-align: center; font-family: 'Impact', sans-serif; color: #2F4F2F;">
+  <div style="font-size: 80px; line-height: 1;">MORROW FARM & LEWISBURG COMMUNITY GARDEN</div>
+  <div style="font-family: 'Gill Sans', sans-serif; font-size: 28px; margin-top: 16px; color: #1f3a1f;">Side-by-Side Historical Timeline</div>
 </div>
 
 :::
-
-:::{.cr-section layout="center"}
 :::{focus-on="cr-both"}
-
-<div style="font-family:'Impact';font-size: 100px;">
-Food Hub
-</div>
-
-<div style="font-family: 'Gill Sans';">
-The Morrow Farm and Lewisburg Community Garden make up 18.37% of total donations to the Food Hub, and 45% of the donations from farms and markets.
-
-- 3,748 lbs of produce was donated by Morrow Farm in 2025
-- 1,397 lbs of produce was donated by Lewisburg Community Garden in 2025
-
-[Union-Snyder Food Hub](https://www.union-snydercaa.org/foodhub)
-
-The Food Hub is a program of the Union-Snyder Community Action Agency operating out of Miller Center for Recreation & Wellness’ Cornerstone Kitchen. The Food Hub is an innovative and flexible solution to local food insecurity as it re-distributes food donations from the community to the various food access programs in Union and Snyder counties as well as to individuals in emergency need of food, who, for a variety of reasons, may not be able to access the other food resources in the area.
-
-[Lewisburg Food Insecurity](https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/)
-
-[PA Hunger Mapping](https://www.centralpafoodbank.org/take-action/policy-research/sun-hunger-mapping/)
-</div>
 
 ::: {layout-ncol=2}
-![](jpg/foodhub1.jpg)
 
-![](jpg/foodhub2.jpg)
-:::
 
-:::
-:::
 
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
-
-<div style="font-family:'Impact';font-size: 100px;">
-Food insecurity in Lewisburg?
-</div>
-
-<div style="font-family: 'Gill Sans';">
-According to Census Reports, 20.8% of people in the Lewisburg Borough fall below the poverty line, which is almost double the US poverty rate.
-
-- For children under 18, the poverty rate is 35%, and for Senior Citizens the poverty rate is 19%.
-- 1 in 8 children in Union County are food insecure according to research from the Central PA Food Bank
-- Across the Snyder, Union, and Northumberland counties, more than 22,000 individuals did not know when their next meal would come in 2022.
-</div>
-
-:::
-:::
-
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
-
-<div style="font-family:'Impact';font-size: 100px;">
-Bucknell Morrow Farm
-</div>
-
-<div style="font-family: 'Gill Sans';">
-
-- The Morrow Farm employs year-round regenerative agricultural practices to promote transformative educational opportunities, produce abundant nutritious foods, and foster student health and well-being. 
-
-- The farm strives to be a welcoming and inclusive space where students, faculty, staff and community members collaborate through active, hands-on learning, cultivating tomorrow’s leaders for a more just and resilient food system.
-
-![](jpg/farmphoto1.png){width=100%}
-https://bucknellian.net/133865/news/bucknell-farm-to-host-annual-earth-day-fest-event/ 
-
-</div>
-:::
-:::
-
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
-
-<div style="font-family:'Impact';font-size: 100px;">
-Lewisburg Community Garden
-</div>
-
-<div style="font-family: 'Gill Sans';">
-The Lewisburg Community Garden is a joint project between Bucknell University and the Borough of Lewisburg. The Borough provides land at North Water Street and St. Anthony Street. 
-
-About the Garden: 
-
-- Half the garden is rented to community members for individual, family, or collective plots, while the other half is volunteer-cultivated to grow organic produce for local food access programs.
-- Approximately 2,000 lbs. of produce each year are donated from the garden to local food pantries and hot meal programs from just half an acre of land.
-- The garden uses a sliding-scale rent system, allowing families with limited financial resources to access plots while those with greater financial flexibility help offset the cost.
-</div>
-
-::: {layout-ncol=2}
-![](jpg/gardenphoto_1.jpg)
-
-![](jpg/gardenphoto1.jpg)
-:::
-
-:::
-:::
-
-:::{.cr-section layout="center"}
-<div style="font-family: 'Impact'; font-size: 100px">
-Student Involvement 
-</div>
-:::
-
-:::{#Involvment .cr-section layout="overlay-center"}
-
-:::{focus-on="cr-full1"}
-<div style="font-family: 'Gill Sans';">
-### Farm Hours - hands-on volunteering: 
-- Offered four evenings per week during fall and spring semesters, and once weekly in summer.
-- Students volunteer alongside Farm staff and community members, learning practical farming skills.
-- Student Farmers also practice leading and teaching volunteers.
-- The 2025 - 2026 report records 88 sessions, totaling approximately 264 hours of programming.
-</div>
-:::
-
-:::{focus-on="cr-full2"}
-<div style="font-family: 'Gill Sans';">
-### Plot rentals:
-- The Lewisburg Community Garden offers individual growing spaces to community members.
-- Renters receive support from Farm and Garden staff and students, with access to tools, compost, and seeds.
-- The Garden supports food security and sustainable gardening; more than 30 plots are rented each year.
-- The Community Garden was established in 2012.
-</div>
-:::
-
-:::{focus-on="cr-full3"}
-<div style="font-family: 'Gill Sans';">
-### U-pick: 
-
-- Started in Fall 2025: the Farm established a dedicated self-harvesting section.
-- Students and community members can pick seasonal vegetables, berries, and cut flowers.
-- First-year students had already experienced berry picking and bouquet-making through orientation tours since 2023, before the dedicated section was established.
-
-U-Pick Section available:
-- 2025: Fall semester -> End of october
-- 2026: April 15 -> End of october
-
-</div>
-:::
-
-:::{#cr-full1}
-![](jpg/Farmhrs.jpg){width=100% style="margin-top:-700px;"}
-:::
-
-:::{#cr-full2}
-![](jpg/Plotrentals.jpg){width=100% style="margin-top:-700px;"}
-:::
-
-:::{#cr-full3}
-![](jpg/Upick.jpg){width=100%}
-:::
-
-:::{#cr-Timeline}
-![](png/Vine.png){.full-img}
-:::
-
-:::
-
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
+```{=html}
+<style>
+.cr-section.fifty-fifty {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  width: 100% !important;
+  max-width: 100% !important;
+  font-size: 1.1rem !important;
+  line-height: 1.5 !important;
+}
+</style>
+```
 
 <style>
-.acad { font-family: 'Gill Sans', sans-serif; color: #1f3a1f; }
-.acad h2 { font-family: 'Impact'; font-size: 100px; margin: 0 0 4px; line-height: 1; }
-.acad .sub { font-size: 20px; margin-bottom: 24px; }
-
-/* big stats */
-.stats { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
-.stat { flex: 1; min-width: 150px; background: rgba(255,255,255,.55); border-radius: 16px; padding: 18px; text-align: center; }
-.stat b { display: block; font-family: 'Impact'; font-size: 56px; color: #2F4F2F; line-height: 1; }
-.stat span { font-size: 16px; }
-
-/* enrollment bars */
-.bar-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 16px; }
-.bar-row .yr { width: 90px; font-weight: bold; }
-.bar-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
-.bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; white-space: nowrap; font-size: 15px; }
-
-/* departments */
-.dept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
-.dept { background: rgba(255,255,255,.55); border-radius: 16px; padding: 16px; }
-.dept .ico { font-size: 36px; }
-.dept h3 { margin: 4px 0 8px; font-size: 20px; }
-.chip { display: inline-block; background: #2F4F2F; color: #fff; border-radius: 20px; padding: 3px 10px; margin: 3px 3px 0 0; font-size: 13px; }
+.cr-section.fifty-fifty {
+  background-color: #8FBC8B;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  font-family: 'Gill Sans', sans-serif;
+  color: #1f3a1f;
+}
+.cr-section.fifty-fifty h3 {
+  font-family: 'Impact', sans-serif;
+  font-size: 60px;
+  font-weight: normal;
+  line-height: 1;
+}
 </style>
-
-<div class="acad">
-
-<h2>In the Classroom</h2>
-<div class="sub">All three colleges: Arts & Sciences, Engineering, Management</div>
-
-<div class="stats">
-  <div class="stat"><b>6,900+</b><span>students since 2018</span></div>
-  <div class="stat"><b>233</b><span>courses</span></div>
-  <div class="stat"><b>3</b><span>colleges</span></div>
-</div>
-
-<div>
-  <div class="bar-row"><div class="yr">2022–23</div><div class="bar-track"><div class="bar" style="width:84%">42 courses · 1,162 students</div></div></div>
-  <div class="bar-row"><div class="yr">2023–24</div><div class="bar-track"><div class="bar" style="width:100%">52 courses · 1,380 students</div></div></div>
-  <div class="bar-row"><div class="yr">2024–25</div><div class="bar-track"><div class="bar" style="width:80%">53 courses · 1,099 students</div></div></div>
-  <div class="bar-row"><div class="yr">2025–26</div><div class="bar-track"><div class="bar" style="width:71%">43 courses · 977 students</div></div></div>
-</div>
-
-<div class="dept-grid">
-  <div class="dept"><div class="ico">🐝</div><h3>Biology</h3>
-    <span class="chip">Soil Health</span><span class="chip">Camera Traps</span><span class="chip">Entomology</span><span class="chip">Beekeeping</span></div>
-  <div class="dept"><div class="ico">🧪</div><h3>Chemistry</h3>
-    <span class="chip">5-year nutrient density study</span></div>
-  <div class="dept"><div class="ico">⚙️</div><h3>Engineering</h3>
-    <span class="chip">Hoophouse automation</span><span class="chip">Ride-on harvester</span><span class="chip">Compost systems</span><span class="chip">Living fences</span></div>
-  <div class="dept"><div class="ico">📊</div><h3>Management</h3>
-    <span class="chip">Crop budgeting</span><span class="chip">$2,000 raised to start the Garden</span></div>
-  <div class="dept"><div class="ico">🌍</div><h3>Environmental Studies & Humanities</h3>
-    <span class="chip">GIS mapping</span><span class="chip">Mushroom inoculation</span><span class="chip">Haudenosaunee seed keeping</span><span class="chip">Ancient crops</span></div>
-  <div class="dept"><div class="ico">🎵</div><h3>Music</h3>
-    <span class="chip">Voice performance at Earth Day Fest</span></div>
-</div>
-
-</div>
-
-:::
-:::
-
-
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
 
 <style>
-.acad { font-family: 'Gill Sans', sans-serif; color: #1f3a1f; }
-.acad h2 { font-family: 'Impact'; font-size: 100px; margin: 0 0 4px; line-height: 1; }
-.acad .sub { font-size: 20px; margin-bottom: 24px; }
-
-/* big stats */
-.stats { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
-.stat { flex: 1; min-width: 150px; background: rgba(255,255,255,.55); border-radius: 16px; padding: 18px; text-align: center; }
-.stat b { display: block; font-family: 'Impact'; font-size: 56px; color: #2F4F2F; line-height: 1; }
-.stat span { font-size: 16px; }
-
-/* enrollment bars */
-.bar-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 16px; }
-.bar-row .yr { width: 90px; font-weight: bold; }
-.bar-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
-.bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; white-space: nowrap; font-size: 15px; }
-
-/* departments */
-.dept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 28px; }
-.dept { background: rgba(255,255,255,.55); border-radius: 16px; padding: 16px; }
-.dept .ico { font-size: 36px; }
-.dept h3 { margin: 4px 0 8px; font-size: 20px; }
-.chip { display: inline-block; background: #2F4F2F; color: #fff; border-radius: 20px; padding: 3px 10px; margin: 3px 3px 0 0; font-size: 13px; }
+.cr-section.fifty-fifty .narrative,
+.cr-section.fifty-fifty .narrative h3,
+.cr-section.fifty-fifty .cr-sticky,
+.cr-section.fifty-fifty .cr-sticky h3 {
+  color: #1f3a1f !important;
+}
 </style>
+:::{.cr-section layout="sidebar-left" .fifty-fifty}
 
-<div class="acad">
+:::{focus-on="cr-sticky1"}
+### Garden
+***2011***
 
-<h2>In the Classroom</h2>
-<div class="sub">All three colleges: Arts &amp; Sciences, Engineering, Management</div>
-
-<div class="stats">
-<div class="stat"><b>6,900+</b><span>students since 2018</span></div>
-<div class="stat"><b>233</b><span>courses</span></div>
-<div class="stat"><b>3</b><span>colleges</span></div>
-</div>
-
-<div>
-<div class="bar-row"><div class="yr">2022–23</div><div class="bar-track"><div class="bar" style="width:84%">42 courses · 1,162 students</div></div></div>
-<div class="bar-row"><div class="yr">2023–24</div><div class="bar-track"><div class="bar" style="width:100%">52 courses · 1,380 students</div></div></div>
-<div class="bar-row"><div class="yr">2024–25</div><div class="bar-track"><div class="bar" style="width:80%">53 courses · 1,099 students</div></div></div>
-<div class="bar-row"><div class="yr">2025–26</div><div class="bar-track"><div class="bar" style="width:71%">43 courses · 977 students</div></div></div>
-</div>
-
-<div class="dept-grid">
-<div class="dept"><div class="ico">🐝</div><h3>Biology</h3><span class="chip">Soil Health</span><span class="chip">Camera Traps</span><span class="chip">Entomology</span><span class="chip">Beekeeping</span></div>
-<div class="dept"><div class="ico">🧪</div><h3>Chemistry</h3><span class="chip">5-year nutrient density study</span></div>
-<div class="dept"><div class="ico">⚙️</div><h3>Engineering</h3><span class="chip">Hoophouse automation</span><span class="chip">Ride-on harvester</span><span class="chip">Compost systems</span><span class="chip">Living fences</span></div>
-<div class="dept"><div class="ico">📊</div><h3>Management</h3><span class="chip">Crop budgeting</span><span class="chip">$2,000 raised to start the Garden</span></div>
-<div class="dept"><div class="ico">🌍</div><h3>Environmental Studies &amp; Humanities</h3><span class="chip">GIS mapping</span><span class="chip">Mushroom inoculation</span><span class="chip">Haudenosaunee seed keeping</span><span class="chip">Ancient crops</span></div>
-<div class="dept"><div class="ico">🎵</div><h3>Music</h3><span class="chip">Voice performance at Earth Day Fest</span></div>
-</div>
-
-</div>
-
-:::
+- Bucknell’s Director of Civic Engagement Janice Butler and Jewish Chaplain Rabbi Serena Fujita applied to the President’s Interfaith Community Service Initiative and began developing a project to bring students, staff, faculty, and community members together.
+- Lewisburg Borough Council approved a 5 year agreement for the garden to be located at the corner of N. Water Street and Saint Anthony Street on the three vacant lots purchased by the federal flood reclamation dollars.
+- The group identified regional food insecurity as a focus and developed the idea for a community garden.
 :::
 
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
+:::{focus-on="cr-sticky2"}
+### Garden
+***2012***
 
-<div class="acad">
-
-<h2>Student Farmers</h2>
-<div class="sub">Paid undergraduate leaders, in the field every week</div>
-
-<div class="stats">
-<div class="stat"><b>100s</b><span>of paid Student Farmers</span></div>
-<div class="stat"><b>5</b><span>specializations to choose from</span></div>
-<div class="stat"><b>6+</b><span>majors represented</span></div>
-</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:8px 0;">What they do</div>
-<div class="dept-grid">
-<div class="dept"><div class="ico">🧭</div><h3>Lead Tours</h3><span class="chip">First-Year Orientation</span><span class="chip">Foundation Seminars</span></div>
-<div class="dept"><div class="ico">🧑‍🌾</div><h3>Direct Volunteers</h3><span class="chip">Lead volunteer groups</span></div>
-<div class="dept"><div class="ico">⏱️</div><h3>Supervise Farm Hours</h3><span class="chip">Evening sessions</span></div>
-<div class="dept"><div class="ico">📋</div><h3>Plan the Farm</h3><span class="chip">Assist with farm planning</span></div>
-</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">Pick a specialty</div>
-<div class="dept-grid">
-<div class="dept"><div class="ico">🐝</div><h3>Beekeeping</h3><span class="chip">with Dr. Beth Capaldi</span></div>
-<div class="dept"><div class="ico">💧</div><h3>Irrigation</h3></div>
-<div class="dept"><div class="ico">♻️</div><h3>Composting</h3></div>
-<div class="dept"><div class="ico">🐛</div><h3>Pest Management</h3></div>
-<div class="dept"><div class="ico">🧺</div><h3>Harvest Operations</h3></div>
-</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">Majors across campus</div>
-<div>
-<span class="chip">Biology</span><span class="chip">Environmental Studies</span><span class="chip">Civil &amp; Environmental Engineering</span><span class="chip">Animal Behavior</span><span class="chip">Management</span><span class="chip">International Relations</span>
-</div>
-
-</div>
+- Janice Butler recruited Plant Biology Professor Mark Spiro to identify a garden site and establish horticultural practices.
+- Community members included Sarajane Snyder 
+- The Lewisburg Community Garden was officially established as a joint venture between Bucknell University’s Office of Civic Engagement and the Lewisburg Borough, led by Stacy Sommerfield.
+- Hosted the first annual Plant Sale
+- Jasmine Johnson and Nick Jones are hired as garden interns.
+- The Buffalo Valley Recreation Camp begins its partnership with the garden.
+- Ground is broken on the garden. The original garden is 210 feet long by 60 feet wide. The space is divided into 2 parcels; half community plots and half rental plots.
+- Started hosting a summer camp through Lewisburg Area Recreation Authority. Led by Bucknell students that created engaging ways for kids to learn more about agriculture. Held summer camp annually until 2019.
+- As the garden started, Bucknell staff and students and volunteers grew and donated produce to the Community Harvest program. “Comm Harv” started out as a weekly hot meal program, serving around 100 free meals each Monday. 
 
 :::
-:::
 
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
+:::{focus-on="cr-sticky3"}
 
-<style>
-/* 8-seat cohort visual */
-.seat-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0 4px; }
-.seat { width: 52px; height: 52px; border-radius: 50%; background: #2F4F2F; color: #fff;
-        display: flex; align-items: center; justify-content: center; font-size: 26px; }
+### Garden
+***2013***
 
-/* 10-week timeline */
-.weeks { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin: 10px 0 6px; }
-.week { background: #2F4F2F; color: #fff; text-align: center; border-radius: 8px;
-        padding: 8px 0; font-size: 14px; font-weight: bold; }
-.week.final { background: #1f3a1f; outline: 3px solid rgba(255,255,255,.7); }
-.week-labels { display: flex; justify-content: space-between; font-size: 14px; }
-
-/* pathway */
-.path { display: flex; align-items: stretch; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-.path .step { flex: 1; min-width: 170px; background: rgba(255,255,255,.55); border-radius: 16px;
-              padding: 16px; text-align: center; }
-.path .step .ico { font-size: 34px; }
-.path .step h3 { margin: 4px 0 6px; font-size: 18px; }
-.path .arrow { align-self: center; font-family: 'Impact'; font-size: 32px; color: #2F4F2F; }
-</style>
-
-<div class="acad">
-
-<h2>Summer Apprentices</h2>
-<div class="sub">The Diversified Vegetable Pre-Apprenticeship (DVP), in collaboration with Pasa Sustainable Agriculture</div>
-
-<div class="stats">
-<div class="stat"><b>40</b><span>total participants, 2022–2026</span></div>
-<div class="stat"><b>8</b><span>graduates recognized at regional PASA conferences</span></div>
-<div class="stat"><b>8</b><span>apprentices per summer</span></div>
-</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:8px 0;">Every summer cohort</div>
-<div class="seat-row">
-<div class="seat">🌱</div><div class="seat">🌱</div><div class="seat">🌱</div><div class="seat">🌱</div>
-<div class="seat">🌱</div><div class="seat">🌱</div><div class="seat">🌱</div><div class="seat">🌱</div>
-</div>
-<div class="sub" style="margin-bottom:8px;">8 in Summer 2025 · 8 in Summer 2026</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">10 weeks of hands-on research</div>
-<div class="weeks">
-<div class="week">1</div><div class="week">2</div><div class="week">3</div><div class="week">4</div><div class="week">5</div>
-<div class="week">6</div><div class="week">7</div><div class="week">8</div><div class="week">9</div><div class="week final">10</div>
-</div>
-<div class="week-labels"><span>Start in the field</span><span>Present a poster 📊</span></div>
-
-<div style="font-family:'Impact';font-size:32px;margin:28px 0 8px;">From apprentice to leader</div>
-<div class="path">
-<div class="step"><div class="ico">🧑‍🌾</div><h3>Summer Apprentice</h3><span class="chip">10-week research project</span></div>
-<div class="arrow">→</div>
-<div class="step"><div class="ico">🎓</div><h3>Symposium</h3><span class="chip">Poster deliverable</span><span class="chip">Susquehanna Valley Undergraduate Research Symposium</span></div>
-<div class="arrow">→</div>
-<div class="step"><div class="ico">🌾</div><h3>Senior Student Farmer</h3><span class="chip">Leadership during the school year</span></div>
-</div>
-
-</div>
+- Hosted its first ever Locavore Dinner this Sunday, September 22nd. This event is a fundraiser for the garden and will feature a wine and appetizer hour with live jazz followed by a four-course meal served at the garden and made with locally sourced ingredients. 
+- Hosted it first ever Zombie 5K, where runners can sign up to be either a human escaping the apocalypse, or one of many zombies there to ambush them.  It was a cool, eerie day in downtown Lewisburg until all broke loose as the first of the runners experienced the wrath of the undead! 
+- Hosted its annual Lewisburg Community Garden Harvest Festival
+- The garden donated produce to other local free meal programs and food banks. 
 
 :::
+
+:::{focus-on="cr-sticky4"}
+
+### Garden
+***2014***
+
+- Grew 2,628 pounds of organically grown fruits and vegetables. 
+- Hosted 2nd Annual Locavore Dinner - an evening of entertainment, drinks and a four course locally produced meal. 
+- With the help of Cole's Hardware, a drip irrigation system was installed
+- Hosted a Planning and Planting workshop. Bucknell Biology professor Mark Spiro covered planning, planting, rotating, and season extension of one’s garden.
 :::
 
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
+:::{focus-on="cr-sticky5"}
 
-<style>
-.dvp { font-family: 'Gill Sans', sans-serif; color: #1f3a1f; }
-.dvp h2 { font-family: 'Impact'; font-size: 100px; margin: 0 0 4px; line-height: 1; }
-.dvp .lead { font-size: 20px; max-width: 760px; margin-bottom: 28px; }
+### Garden
+***2015***
 
-/* ring + side text */
-.dvp-top { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; margin-bottom: 36px; }
-.dvp-ring { width: 190px; height: 190px; border-radius: 50%; flex-shrink: 0;
-            background: conic-gradient(#2F4F2F 0 20%, rgba(255,255,255,.55) 20% 100%);
-            display: flex; align-items: center; justify-content: center; }
-.dvp-ring .inner { width: 142px; height: 142px; border-radius: 50%; background: #8FBC8B;
-                   display: flex; flex-direction: column; align-items: center; justify-content: center; }
-.dvp-ring .inner b { font-family: 'Impact'; font-size: 54px; line-height: 1; color: #2F4F2F; }
-.dvp-ring .inner span { font-size: 14px; }
-.dvp-top .txt { flex: 1; min-width: 240px; font-size: 20px; line-height: 1.4; }
-.dvp-top .txt .big { font-family: 'Impact'; font-size: 40px; display: block; color: #2F4F2F; }
-
-/* growing plant timeline */
-.dvp-grow { position: relative; margin: 12px 0 40px; padding-top: 30px; }
-.dvp-grow::before { content: ""; position: absolute; left: 0; right: 0; bottom: 38px; height: 8px;
-                    border-radius: 8px; background: #2F4F2F; }
-.dvp-stages { display: flex; justify-content: space-between; align-items: flex-end; position: relative; }
-.dvp-stage { text-align: center; flex: 1; }
-.dvp-stage .p { display: block; line-height: 1; margin-bottom: 14px; }
-.dvp-stage .wk { display: inline-block; background: #2F4F2F; color: #fff; border-radius: 20px;
-                 padding: 2px 10px; font-size: 13px; font-weight: bold; }
-.dvp-caption { display: flex; justify-content: space-between; font-size: 16px; margin-top: 10px; }
-
-/* poster board */
-.dvp-poster { background: #fffdf5; border: 6px solid #2F4F2F; border-radius: 6px; padding: 22px 26px;
-              max-width: 620px; transform: rotate(-1.2deg); box-shadow: 8px 10px 0 rgba(31,58,31,.35);
-              margin: 0 0 36px 8px; }
-.dvp-poster .pt { font-family: 'Impact'; font-size: 30px; margin: 0 0 4px; }
-.dvp-poster .ps { font-size: 15px; margin-bottom: 14px; }
-.dvp-poster .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-.dvp-poster .col { background: #e8f1e4; border-radius: 4px; padding: 8px; font-size: 12px; text-align: center; }
-.dvp-poster .col i { display: block; font-style: normal; font-size: 26px; }
-
-/* closing ribbon */
-.dvp-ribbon { background: #2F4F2F; color: #fff; border-radius: 12px; padding: 22px 28px;
-              font-size: 22px; line-height: 1.35; position: relative; }
-.dvp-ribbon .arrow { font-family: 'Impact'; font-size: 30px; margin: 0 8px; }
-</style>
-
-<div class="dvp">
-
-<h2>Summer Apprentices</h2>
-<div class="lead">Every summer, the Diversified Vegetable Pre-Apprenticeship (DVP) brings a small cohort to the farm, in collaboration with Pasa Sustainable Agriculture.</div>
-
-<div class="dvp-top">
-  <div class="dvp-ring"><div class="inner"><b>8/40</b><span>graduates</span></div></div>
-  <div class="txt">
-    <span class="big">40 participants, 2022–2026</span>
-    8 graduates were recognized at regional PASA conferences. Each summer's cohort is 8 student apprentices, including Summer 2025 and Summer 2026.
-  </div>
-</div>
-
-<div style="font-family:'Impact';font-size:32px;margin:0 0 4px;">Ten weeks, one growing season</div>
-<div class="dvp-grow">
-  <div class="dvp-stages">
-    <div class="dvp-stage"><span class="p" style="font-size:30px;">🌰</span><span class="wk">Wk 1</span></div>
-    <div class="dvp-stage"><span class="p" style="font-size:38px;">🌱</span><span class="wk">Wk 3</span></div>
-    <div class="dvp-stage"><span class="p" style="font-size:48px;">🌿</span><span class="wk">Wk 5</span></div>
-    <div class="dvp-stage"><span class="p" style="font-size:58px;">🥬</span><span class="wk">Wk 7</span></div>
-    <div class="dvp-stage"><span class="p" style="font-size:70px;">🍅</span><span class="wk">Wk 10</span></div>
-  </div>
-</div>
-<div class="dvp-caption"><span>Hands-on research begins</span><span>Poster deliverable complete</span></div>
-
-<div style="font-family:'Impact';font-size:32px;margin:32px 0 14px;">The finish line: a poster</div>
-<div class="dvp-poster">
-  <div class="pt">DVP Research Poster</div>
-  <div class="ps">Presented at the Susquehanna Valley Undergraduate Research Symposium</div>
-  <div class="cols">
-    <div class="col"><i>🔬</i>10-week project</div>
-    <div class="col"><i>📊</i>Poster deliverable</div>
-    <div class="col"><i>🎤</i>Symposium</div>
-  </div>
-</div>
-
-<div class="dvp-ribbon">
-  Apprentice <span class="arrow">→</span> Senior Student Farmer<br>
-  <span style="font-size:17px;">Many DVP apprentices step into leadership roles on the farm during the school year.</span>
-</div>
-
-</div>
+- Harvested 2507 lbs of produce
+- Estimated market value of produce harvested - $6243.79
+- Total number of classes, programs and community organizations impacted – 20
+- Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale. Total raised not available.
+- Locavore Dinner – 31 Bucknell faculty and staff, 20 community members. $3,900 raised (this included $1,750 raised through a raffle).
 
 :::
-:::
 
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
+:::{focus-on="cr-sticky6"}
 
-<div style="font-family:'Impact';font-size: 100px;">
-Summer Apprentices (DVP Cohorts)
-</div>
+### Garden
+***2016***
 
-<div style="font-family: 'Gill Sans';">
-Summers feature the Diversified Vegetable Pre-Apprenticeship (DVP) program, operated in collaboration with Pasa Sustainable Agriculture.
-
-- **DVP Program Totals (2022–2026):** 40 total participants, with 8 graduates recognized at regional PASA conferences.
-- **Cohort Size:** 8 student apprentices per summer (e.g., 8 in Summer 2025, 8 in Summer 2026).
-- **Student Output:** Conduct 10-week hands-on research projects and present poster deliverables at the Susquehanna Valley Undergraduate Research Symposium. Many DVP apprentices transition into senior Student Farmer leadership roles during the school year.
-</div>
-
-<div style="font-family: 'Gill Sans'; margin-top: 24px;">
-<div style="font-family:'Impact'; font-size: 32px; margin-bottom: 8px;">DVP Program Totals, 2022–2026</div>
-
-<div style="display:flex; align-items:center; gap:12px; margin:8px 0;">
-  <div style="width:170px; font-weight:bold;">Total participants</div>
-  <div style="flex:1; background:rgba(255,255,255,.4); border-radius:20px; overflow:hidden;">
-    <div style="width:100%; background:#2F4F2F; color:#fff; padding:6px 12px; border-radius:20px;">40</div>
-  </div>
-</div>
-
-<div style="display:flex; align-items:center; gap:12px; margin:8px 0;">
-  <div style="width:170px; font-weight:bold;">PASA graduates</div>
-  <div style="flex:1; background:rgba(255,255,255,.4); border-radius:20px; overflow:hidden;">
-    <div style="width:20%; background:#2F4F2F; color:#fff; padding:6px 12px; border-radius:20px;">8</div>
-  </div>
-</div>
-</div>
-
-<!-- PHOTO: when you have a picture, replace the empty box below with:
-![](jpg/dvp.jpg){width=100%}
--->
-<div style="height:350px; margin-top:24px;"></div>
+- Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale. Raised $3,239.
+- Locavore Dinner – 34 Bucknell faculty and staff, 18 community members. $2,040 raised.
+- Total pounds of produce harvested – 3,688 lbs. 
+- Estimated market value of produce harvested - $9183.12
 
 :::
+
+:::{focus-on="cr-sticky7"}
+
+### Garden
+***2017***
+
+- Total pounds of produce harvested – 1,465 lbs. 
+- Estimated market value of produce harvested - $4,281
+- Total Number of Classes, Programs and Community Organizations Impacted – 37
+- Sowing Change Regional Campus and Community Garden Convening – 78 representatives of campus gardens, community gardens, food assistance programs, K-12 schools, and agricultural organizations. LCG staff were involved in planning and facilitating the event.
+- Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale. $3,433 raised.
+- Locavore Fundraiser – 43 Bucknell faculty and staff, 34 community members. $2,100 raised.  
 :::
-:::{.cr-section layout="center"}
-:::{focus-on="cr-both"}
 
-<style>
-.dvp-title { font-family: 'Impact'; font-size: 100px; }
-.dvp-body { font-family: 'Gill Sans', sans-serif; }
-.dvp-fig-title { font-family: 'Impact'; font-size: 32px; margin: 24px 0 8px; }
-.dvp-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
-.dvp-label { width: 170px; font-weight: bold; }
-.dvp-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
-.dvp-bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; }
-.dvp-space { height: 350px; }
-</style>
 
-<div class="dvp-title">
-Summer Apprentices
-</div>
+:::{focus-on="cr-sticky8"}
 
-<div class="dvp-body">
+### Garden
+***2018***
 
-Summers feature the Diversified Vegetable Pre-Apprenticeship (DVP) program, operated in collaboration with Pasa Sustainable Agriculture.
+- Total pounds of produce harvested – 2,396 lbs. 
+- Estimated market value of produce harvested - $6,362
+- Total Number of Classes, Programs and Community Organizations Impacted – 27
+- Sowing Change Regional Campus and Community Garden Convening – 71 representatives of campus gardens, community gardens, food assistance programs, K-12 schools, and agricultural organizations. LCG staff were involved in planning and facilitating the event.
+- Spring Plant Sales: More than 2,000 plant starts sold at an April Plant Sale and our Annual Plant Sale in May. - We raised a total of $3,309. 
+- Locavore Dinner – A garden Advisory Board Member hosted a ticketed dinner at her home for 8 guests, raising $800.
+:::
 
-- **DVP Program Totals (2022–2026):** 40 total participants, with 8 graduates recognized at regional PASA conferences.
-- **Cohort Size:** 8 student apprentices per summer (e.g., 8 in Summer 2025, 8 in Summer 2026).
-- **Student Output:** Conduct 10-week hands-on research projects and present poster deliverables at the Susquehanna Valley Undergraduate Research Symposium. Many DVP apprentices transition into senior Student Farmer leadership roles during the school year.
+:::{focus-on="cr-sticky9"}
 
-</div>
+### Garden
+***2019***
+- Hosted a seed workshop and swap. Seeds are donated from Fedco, Hudson Valley Seeds, Baker's Creek and Renee's Garden Seeds. Lots of interesting varieties and main staples, too.
+- AmeriCorps members built a table-height raised garden bed for the Lewisburg Community Garden. Having this bed at the garden makes the LCG and gardening more accessible!
+:::
 
-<div class="dvp-body">
-<div class="dvp-fig-title">DVP Program Totals, 2022–2026</div>
-<div class="dvp-row">
-  <div class="dvp-label">Total participants</div>
-  <div class="dvp-track"><div class="dvp-bar" style="width:100%;">40</div></div>
-</div>
-<div class="dvp-row">
-  <div class="dvp-label">Recognition at Regional PASA Conferences</div>
-  <div class="dvp-track"><div class="dvp-bar" style="width:20%;">8</div></div>
-</div>
-</div>
+:::{focus-on="cr-sticky10"}
 
-<!-- PHOTO: replace the empty space below with ![](jpg/dvp.jpg){width=100%} -->
+### Garden
+***2020***
 
-<div class="dvp-space"></div>
+- The Lewisburg Community Garden held an online plant sale fundraiser. All sales go directly to the Lewisburg Community Garden.
+- Each year they grow fresh produce to donate into the local community and they hold educational opportunities related to growing your own food!
+- Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.
+:::
+
+:::{focus-on="cr-sticky11"}
+
+### Garden
+***2021***
+- Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.
+:::
+
+:::{focus-on="cr-sticky12"}
+
+### Garden
+***2022***
+“All of our broccoli, kale, and cabbage is getting such a good drink today!”
+insert picture
+:::
+
+:::{focus-on="cr-sticky13"}
+
+### Garden
+***2023***
+insert picture
+:::
+
+:::{focus-on="cr-sticky14"}
+
+### Garden
+***2024***
+- Welcomed over 127 volunteers from the local community
+Hosted over 40 garden members, renting plots and growing their own food
+- Donated 1233 pounds of produce to the Union Snyder CAA Food Hub and directly to individuals
+- Taught and utilized organic growing practices
+- Hosted the Navigators, a family scouting group, twice during the season
+- Presented at the International Town & Gown Association about building effective collaborations for food security
+- Collaborated with the Bucknell Lacrosse Team to redo our gravel pathway
+- Celebrated the end of the season with a community potluck dinner
+:::
+
+:::{focus-on="cr-sticky15"}
+
+### Garden
+***2025***
+- Hosted first ever community garden tour, where participants visited local private and public gardens. 40 people helped raise $750.
+- Grew 1840 pounds of produce to share with the community through local food pantries.
+- Held 48 volunteer sessions and welcomed community members to learn and grow food together.
+- 10 new and 32 returning members that rented plots.
+- Built partnerships with Orontes, Yoder Barns, Weis, J & L, Jordan Services LLC, and Lewisburg Neighborhoods.
+- Hosted 5 potlucks
+- Welcomes Secretary of Agriculture Russel and were featured in the daily item.
+:::
+
+:::{#cr-sticky1}
+
+### Farm
+***2011***
+
+- The farm did not exist at this time
+
+:::
+
+:::{#cr-sticky2}
+### Farm
+***2012***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky3}
+### Farm
+***2013***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky4}
+### Farm
+***2014***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky5}
+### Farm
+***2015***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky6}
+### Farm
+***2016***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky7}
+### Farm
+***2017***
+
+- The farm did not exist at this time
+:::
+
+:::{#cr-sticky8}
+### Farm
+***2018***
+
+- February: Five-acre parcel approved as a farm site.
+- Spring/Summer: Jen Schneidman Partica hired full time as Farm and Garden Coordinator. Fields prepared and basic infrastructure established, including water lines, a tool shed, and walking paths.
+- August: Began hosting student groups, orientation programs, and classes, with over 250 students using the farm in its first semester.
+:::
+
+:::{#cr-sticky9}
+### Farm
+***2019***
+
+- Spring/Summer: Planted the first fruit and vegetable crops and harvested 2,600 lbs. of produce for local food security programs.
+:::
+
+:::{#cr-sticky10}
+### Farm
+***2020***
+- Winter: Built the first hoophouse, “Slug,” in collaboration with an engineering student to support year-round cultivation.
+- Spring: Briefly paused farm operations due to COVID-19.
+- Summer: Established a labyrinth with the Office of Religious and Spiritual Life to promote reflection and connection to nature.
+:::
+
+:::{#cr-sticky11}
+### Farm
+***2021***
+- Expanded the orchard and food forest.
+:::
+
+:::{#cr-sticky12}
+### Farm
+***2022***
+- February: Student farmers and the Farm & Garden Manager presented research on composting, cover crops, and Indigenous farming methods at PASA’s Winter Conference.
+- Summer: Continued participation in PASA’s Soil Health Benchmark Study and began hosting the Diversified Vegetable Pre-Apprenticeship (DVP) program.
+- Fall: Co-hosted Ramp-Up with MSS, focusing on race, social justice in the food system, and connections to food and farming.
+:::
+
+:::{#cr-sticky13}
+### Farm
+***2023***
+- Spring: Launched an Earth Day celebration to engage students and celebrate the environment.
+- July: Bucknell Farm and Lewisburg Community Garden, which had always operated together, were officially established as one independent program reporting to the Associate Provost for Research and Creative Inquiry.
+- Fall: Began hosting Farm Tours during First Year Orientation, reaching at least 200 students.
+- Fall: Launched the Harvest Festival, featuring farm produce, berry picking, flower bouquets, and activities.
+:::
+
+:::{#cr-sticky14}
+### Farm
+***2024***
+- Summer: Continued the DVP program for its third year. By this time, 24 people had participated, and the first graduate was recognized at the 2024 PASA Conference.
+- October: Built the second passive greenhouse, “Snail,” tripling season-extension capacity and supporting winter and early-spring food production.
+- More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
+- More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
+:::
+
+:::{#cr-sticky15}
+### Farm
+***2025***
+- Spring: Following a major gift, the farm was renamed Morrow Farm and began its next phase of growth under a strategic plan and site design.
+- Fall: Established a You-Pick section offering seasonal vegetables, berries, and cut flowers to students and the community. These items are excluded from reported harvest totals.
 
 :::
 :::
