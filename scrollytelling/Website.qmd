@@ -12,7 +12,7 @@ css: Wesite_Style.css
 :::{.cr-section layout="center"}
 
 <div class="hero-header">
-  <h1>MORROW FARM</h1>
+  <h1>MORROW FARM & LEWISBURG COMMUNITY GARDEN</h1>
   <p>Creating change through growth</p>
 </div>
  
@@ -275,6 +275,53 @@ U-Pick Section available:
 </div>
 
 </div>
+
+:::
+:::
+
+:::{.cr-section layout="center"}
+:::{focus-on="cr-both"}
+
+<style>
+.dvp-title { font-family: 'Impact'; font-size: 100px; }
+.dvp-body { font-family: 'Gill Sans', sans-serif; }
+.dvp-fig-title { font-family: 'Impact'; font-size: 32px; margin: 24px 0 8px; }
+.dvp-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; }
+.dvp-label { width: 170px; font-weight: bold; }
+.dvp-track { flex: 1; background: rgba(255,255,255,.4); border-radius: 20px; overflow: hidden; }
+.dvp-bar { background: #2F4F2F; color: #fff; padding: 6px 12px; border-radius: 20px; }
+.dvp-space { height: 350px; }
+</style>
+
+<div class="dvp-title">
+Summer Apprentices
+</div>
+
+<div class="dvp-body">
+
+Summers feature the Diversified Vegetable Pre-Apprenticeship (DVP) program, operated in collaboration with Pasa Sustainable Agriculture.
+
+- **DVP Program Totals (2022–2026):** 40 total participants, with 8 graduates recognized at regional PASA conferences.
+- **Cohort Size:** 8 student apprentices per summer (e.g., 8 in Summer 2025, 8 in Summer 2026).
+- **Student Output:** Conduct 10-week hands-on research projects and present poster deliverables at the Susquehanna Valley Undergraduate Research Symposium. Many DVP apprentices transition into senior Student Farmer leadership roles during the school year.
+
+</div>
+
+<div class="dvp-body">
+<div class="dvp-fig-title">DVP Program Totals, 2022–2026</div>
+<div class="dvp-row">
+  <div class="dvp-label">Total participants</div>
+  <div class="dvp-track"><div class="dvp-bar" style="width:100%;">40</div></div>
+</div>
+<div class="dvp-row">
+  <div class="dvp-label">Recognition at Regional PASA Conferences</div>
+  <div class="dvp-track"><div class="dvp-bar" style="width:20%;">8</div></div>
+</div>
+</div>
+
+<!-- PHOTO: replace the empty space below with ![](jpg/dvp.jpg){width=100%} -->
+
+<div class="dvp-space"></div>
 
 :::
 :::
