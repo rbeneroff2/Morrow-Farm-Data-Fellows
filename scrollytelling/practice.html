@@ -72,6 +72,86 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<nav id="year-nav" aria-label="Jump to year"></nav>
+
+<style>
+#year-nav {
+  position: fixed;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 6px;
+  background: rgba(31, 58, 31, 0.9);
+  border-radius: 12px;
+}
+#year-nav button {
+  all: unset;
+  cursor: pointer;
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #e8f3e8;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+#year-nav button:hover { background: rgba(255, 255, 255, 0.2); }
+#year-nav button.active {
+  background: #8FBC8B;
+  color: #1f3a1f;
+  font-weight: bold;
+}
+/* keep page content from sliding under the bar */
+body { padding-right: 60px; }
+
+@media (max-width: 700px) {
+  #year-nav { display: none; }
+  body { padding-right: 0; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const nav = document.getElementById("year-nav");
+  const firstYear = 2011, lastYear = 2025;
+  const buttons = [];
+
+  function getSection(n) {
+    return document.querySelector(
+      '[data-focus-on="cr-sticky' + n + '"], [focus-on="cr-sticky' + n + '"]'
+    );
+  }
+
+  for (let n = 1; n <= lastYear - firstYear + 1; n++) {
+    const b = document.createElement("button");
+    b.textContent = firstYear + n - 1;
+    b.addEventListener("click", function () {
+      const el = getSection(n);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    nav.appendChild(b);
+    buttons.push(b);
+  }
+
+  // highlight the year whose section is closest to the middle of the screen
+  function updateActive() {
+    let best = -1, bestDist = Infinity;
+    for (let n = 1; n <= buttons.length; n++) {
+      const el = getSection(n);
+      if (!el) continue;
+      const r = el.getBoundingClientRect();
+      const dist = Math.abs(r.top + r.height / 2 - window.innerHeight / 2);
+      if (dist < bestDist) { bestDist = dist; best = n - 1; }
+    }
+    buttons.forEach((b, i) => b.classList.toggle("active", i === best));
+  }
+  window.addEventListener("scroll", updateActive, { passive: true });
+  updateActive();
+});
+</script>
 <div class="cr-section cr-column-screen center">
 <div class="narrative-col">
 <div class="trigger" style="text-align: center; font-family: 'Impact', sans-serif; color: #2F4F2F;">
@@ -110,19 +190,71 @@ Side-by-Side Historical Timeline
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <style>
+/* 50/50 layout (unchanged) */
 .cr-section.fifty-fifty {
-  background-color: #8FBC8B;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
 }
 .cr-section.fifty-fifty .narrative-col,
 .cr-section.fifty-fifty .sticky-col-stack {
-  font-family: 'Gill Sans', sans-serif;
-  color: #1f3a1f;
+  width: 100% !important;
+  max-width: 100% !important;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif !important;
+  font-size: 1.1rem !important;
+  line-height: 1.55 !important;
 }
+
+/* Cards */
+.cr-section.fifty-fifty .narrative,
+.cr-section.fifty-fifty .cr-sticky {
+  background: rgba(255, 255, 255, .6);
+  border-radius: 16px;
+  padding: 20px 26px;
+  box-shadow: 0 3px 10px rgba(47, 79, 47, .2);
+  color: #1f3a1f !important;
+}
+
+/* Garden / Farm headings */
 .cr-section.fifty-fifty h3 {
-  font-family: 'Impact', sans-serif;
-  font-size: 60px;
+  font-family: 'Impact', sans-serif !important;
+  font-size: 64px;
   font-weight: normal;
   line-height: 1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #2F4F2F !important;
+  margin: 0 0 6px;
+}
+
+/* Year as a dark green pill (the ***2011*** line) */
+.cr-section.fifty-fifty strong em,
+.cr-section.fifty-fifty em strong {
+  display: inline-block;
+  background: #2F4F2F;
+  color: #fff;
+  font-family: 'Impact', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 26px;
+  letter-spacing: 1px;
+  border-radius: 20px;
+  padding: 2px 18px;
+  margin-bottom: 14px;
+}
+
+/* Bullets */
+.cr-section.fifty-fifty ul {
+  padding-left: 1.2em;
+  margin: 0;
+}
+.cr-section.fifty-fifty li {
+  margin: 8px 0;
+}
+.cr-section.fifty-fifty li::marker {
+  color: #2F4F2F;
+}
+
+@media (max-width: 800px) {
+  .cr-section.fifty-fifty h3 { font-size: 44px; }
 }
 </style>
 </div>
@@ -130,11 +262,15 @@ Side-by-Side Historical Timeline
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <style>
-.cr-section.fifty-fifty .narrative,
-.cr-section.fifty-fifty .narrative h3,
-.cr-section.fifty-fifty .cr-sticky,
+.cr-section.fifty-fifty .cr-sticky img {
+  display: block;
+  max-width: 100%;
+  max-height: 30vh;
+  object-fit: contain;
+  margin: 0.75rem auto 0;
+}
 .cr-section.fifty-fifty .cr-sticky h3 {
-  color: #1f3a1f !important;
+  margin-top: 0;
 }
 </style>
 </div>

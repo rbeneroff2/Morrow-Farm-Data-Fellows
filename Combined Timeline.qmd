@@ -6,14 +6,108 @@ cr-style:
       narrative-background-color-sidebar: "#8FBC8B"
   
 css: Wesite_Style.css
----
 
+---
+```{=html}
+<nav id="year-nav" aria-label="Jump to year"></nav>
+
+<style>
+#year-nav {
+  position: fixed;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 6px;
+  background: rgba(31, 58, 31, 0.9);
+  border-radius: 12px;
+}
+#year-nav button {
+  all: unset;
+  cursor: pointer;
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #e8f3e8;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+#year-nav button:hover { background: rgba(255, 255, 255, 0.2); }
+#year-nav button.active {
+  background: #8FBC8B;
+  color: #1f3a1f;
+  font-weight: bold;
+}
+/* keep page content from sliding under the bar */
+body { padding-right: 60px; }
+
+@media (max-width: 700px) {
+  #year-nav { display: none; }
+  body { padding-right: 0; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const nav = document.getElementById("year-nav");
+  const firstYear = 2011, lastYear = 2025;
+  const buttons = [];
+
+  function getSection(n) {
+    return document.querySelector(
+      '[data-focus-on="cr-sticky' + n + '"], [focus-on="cr-sticky' + n + '"]'
+    );
+  }
+
+  for (let n = 1; n <= lastYear - firstYear + 1; n++) {
+    const b = document.createElement("button");
+    b.textContent = firstYear + n - 1;
+    b.addEventListener("click", function () {
+      const el = getSection(n);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    nav.appendChild(b);
+    buttons.push(b);
+  }
+
+  // highlight the year whose section is closest to the middle of the screen
+  function updateActive() {
+    let best = -1, bestDist = Infinity;
+    for (let n = 1; n <= buttons.length; n++) {
+      const el = getSection(n);
+      if (!el) continue;
+      const r = el.getBoundingClientRect();
+      const dist = Math.abs(r.top + r.height / 2 - window.innerHeight / 2);
+      if (dist < bestDist) { bestDist = dist; best = n - 1; }
+    }
+    buttons.forEach((b, i) => b.classList.toggle("active", i === best));
+  }
+  window.addEventListener("scroll", updateActive, { passive: true });
+  updateActive();
+});
+</script>
+```
 :::{.cr-section layout="center"}
 
 <div class="hero-header">
   <h1 style="font-size: 80px !important; text-align: center !important; font-family: 'Impact', sans-serif !important;">MORROW FARM & LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE</h1>
 </div>
 
+<style>
+.cr-section.fifty-fifty .cr-sticky img {
+  display: block;
+  max-width: 100%;
+  max-height: 30vh;
+  object-fit: contain;
+  margin: 0.75rem auto 0;
+}
+.cr-section.fifty-fifty .cr-sticky h3 {
+  margin-top: 0;
+}
+</style>
 :::
 :::{focus-on="cr-both"}
 
@@ -35,6 +129,50 @@ css: Wesite_Style.css
 }
 </style>
 ```
+
+```{=html}
+<style>
+.cr-section.fifty-fifty {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  width: 100% !important;
+  max-width: 100% !important;
+  font-size: 1.1rem !important;
+  line-height: 1.5 !important;
+}
+</style>
+```
+
+<style>
+.cr-section.fifty-fifty {
+  background-color: #8FBC8B;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  font-family: 'Gill Sans', sans-serif;
+  color: #1f3a1f;
+}
+.cr-section.fifty-fifty h3 {
+  font-family: 'Impact', sans-serif;
+  font-size: 60px;
+  font-weight: normal;
+  line-height: 1;
+}
+</style>
+
+<style>
+.cr-section.fifty-fifty .narrative,
+.cr-section.fifty-fifty .narrative h3,
+.cr-section.fifty-fifty .cr-sticky,
+.cr-section.fifty-fifty .cr-sticky h3 {
+  color: #1f3a1f !important;
+}
+</style>
+
+
+
 :::{.cr-section layout="sidebar-left" .fifty-fifty}
 
 :::{focus-on="cr-sticky1"}
@@ -67,9 +205,9 @@ css: Wesite_Style.css
 ### Garden
 ***2013***
 
-- Hosted its first ever Locavore Dinner this Sunday, September 22nd. This event is a fundraiser for the garden and will feature a wine and appetizer hour with live jazz followed by a four-course meal served at the garden and made with locally sourced ingredients. 
-- Hosted it first ever Zombie 5K, where runners can sign up to be either a human escaping the apocalypse, or one of many zombies there to ambush them.  It was a cool, eerie day in downtown Lewisburg until all broke loose as the first of the runners experienced the wrath of the undead! 
-- Hosted its annual Lewisburg Community Garden Harvest Festival
+- Hosted first ever Locavore Dinner - fundraiser that features a wine and appetizer hour with live jazz followed by a four-course meal made with locally sourced ingredients. 
+- Hosted first ever Zombie 5K, where runners can sign up to be either a human escaping the apocalypse, or one of many zombies there to ambush them. 
+- Hosted annual Lewisburg Community Garden Harvest Festival
 - The garden donated produce to other local free meal programs and food banks. 
 
 :::
@@ -93,7 +231,7 @@ css: Wesite_Style.css
 - Harvested 2507 lbs of produce
 - Estimated market value of produce harvested - $6243.79
 - Total number of classes, programs and community organizations impacted – 20
-- Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale. Total raised not available.
+- Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale.
 - Locavore Dinner – 31 Bucknell faculty and staff, 20 community members. $3,900 raised (this included $1,750 raised through a raffle).
 
 :::
@@ -135,13 +273,15 @@ css: Wesite_Style.css
 - Sowing Change Regional Campus and Community Garden Convening – 71 representatives of campus gardens, community gardens, food assistance programs, K-12 schools, and agricultural organizations. LCG staff were involved in planning and facilitating the event.
 - Spring Plant Sales: More than 2,000 plant starts sold at an April Plant Sale and our Annual Plant Sale in May. - We raised a total of $3,309. 
 - Locavore Dinner – A garden Advisory Board Member hosted a ticketed dinner at her home for 8 guests, raising $800.
+
 :::
 
 :::{focus-on="cr-sticky9"}
 
 ### Garden
 ***2019***
-- Hosted a seed workshop and swap. Seeds are donated from Fedco, Hudson Valley Seeds, Baker's Creek and Renee's Garden Seeds. Lots of interesting varieties and main staples, too.
+
+- Hosted a seed workshop and swap. Seeds are donated from Fedco, Hudson Valley Seeds, Baker's Creek and Renee's Garden Seeds. 
 - AmeriCorps members built a table-height raised garden bed for the Lewisburg Community Garden. Having this bed at the garden makes the LCG and gardening more accessible!
 :::
 
@@ -151,7 +291,6 @@ css: Wesite_Style.css
 ***2020***
 
 - The Lewisburg Community Garden held an online plant sale fundraiser. All sales go directly to the Lewisburg Community Garden.
-- Each year they grow fresh produce to donate into the local community and they hold educational opportunities related to growing your own food!
 - Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.
 :::
 
@@ -159,6 +298,7 @@ css: Wesite_Style.css
 
 ### Garden
 ***2021***
+
 - Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.
 :::
 
@@ -166,21 +306,24 @@ css: Wesite_Style.css
 
 ### Garden
 ***2022***
-“All of our broccoli, kale, and cabbage is getting such a good drink today!”
-insert picture
+
+- Hosted annual Spring Plant Sale
+- Held Community Garden Hours where community members could engage in hands-on learning about cultivation and agriculture, while helping fight food insecurity
 :::
 
 :::{focus-on="cr-sticky13"}
 
 ### Garden
 ***2023***
-insert picture
+
+-Hosted volunteer shifts where community members could engage with the farm
 :::
 
 :::{focus-on="cr-sticky14"}
 
 ### Garden
 ***2024***
+
 - Welcomed over 127 volunteers from the local community
 Hosted over 40 garden members, renting plots and growing their own food
 - Donated 1233 pounds of produce to the Union Snyder CAA Food Hub and directly to individuals
@@ -195,6 +338,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 
 ### Garden
 ***2025***
+
 - Hosted first ever community garden tour, where participants visited local private and public gardens. 40 people helped raise $750.
 - Grew 1840 pounds of produce to share with the community through local food pantries.
 - Held 48 volunteer sessions and welcomed community members to learn and grow food together.
@@ -262,6 +406,8 @@ Hosted over 40 garden members, renting plots and growing their own food
 - February: Five-acre parcel approved as a farm site.
 - Spring/Summer: Jen Schneidman Partica hired full time as Farm and Garden Coordinator. Fields prepared and basic infrastructure established, including water lines, a tool shed, and walking paths.
 - August: Began hosting student groups, orientation programs, and classes, with over 250 students using the farm in its first semester.
+![](scrollytelling/jpg/farm-2018.jpg)
+
 :::
 
 :::{#cr-sticky9}
@@ -274,46 +420,62 @@ Hosted over 40 garden members, renting plots and growing their own food
 :::{#cr-sticky10}
 ### Farm
 ***2020***
-- Winter: Built the first hoophouse, “Slug,” in collaboration with an engineering student to support year-round cultivation.
+
+- Winter: Built the first hoophouse, “Snail”, in collaboration with an engineering student to support year-round cultivation.
 - Spring: Briefly paused farm operations due to COVID-19.
 - Summer: Established a labyrinth with the Office of Religious and Spiritual Life to promote reflection and connection to nature.
+![](scrollytelling/jpg/farm-2020-2.png)
+
 :::
 
 :::{#cr-sticky11}
 ### Farm
 ***2021***
+
 - Expanded the orchard and food forest.
+![](scrollytelling/jpg/farm-2021.jpg)
+
 :::
 
 :::{#cr-sticky12}
 ### Farm
 ***2022***
+
 - February: Student farmers and the Farm & Garden Manager presented research on composting, cover crops, and Indigenous farming methods at PASA’s Winter Conference.
 - Summer: Continued participation in PASA’s Soil Health Benchmark Study and began hosting the Diversified Vegetable Pre-Apprenticeship (DVP) program.
 - Fall: Co-hosted Ramp-Up with MSS, focusing on race, social justice in the food system, and connections to food and farming.
+![](scrollytelling/jpg/farm-2022.jpg)
+
 :::
 
 :::{#cr-sticky13}
 ### Farm
 ***2023***
+
 - Spring: Launched an Earth Day celebration to engage students and celebrate the environment.
 - July: Bucknell Farm and Lewisburg Community Garden, which had always operated together, were officially established as one independent program reporting to the Associate Provost for Research and Creative Inquiry.
 - Fall: Began hosting Farm Tours during First Year Orientation, reaching at least 200 students.
 - Fall: Launched the Harvest Festival, featuring farm produce, berry picking, flower bouquets, and activities.
+![](scrollytelling/jpg/farm-2023.jpg)
+
 :::
 
 :::{#cr-sticky14}
 ### Farm
 ***2024***
+
 - Summer: Continued the DVP program for its third year. By this time, 24 people had participated, and the first graduate was recognized at the 2024 PASA Conference.
-- October: Built the second passive greenhouse, “Snail,” tripling season-extension capacity and supporting winter and early-spring food production.
+- October: Built the second passive greenhouse, “Slug,” tripling season-extension capacity and supporting winter and early-spring food production.
 - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
 - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
+![](scrollytelling/jpg/farm-2024.jpg)
+
 :::
 
 :::{#cr-sticky15}
 ### Farm
 ***2025***
+
 - Spring: Following a major gift, the farm was renamed Morrow Farm and began its next phase of growth under a strategic plan and site design.
 - Fall: Established a You-Pick section offering seasonal vegetables, berries, and cut flowers to students and the community. These items are excluded from reported harvest totals.
 

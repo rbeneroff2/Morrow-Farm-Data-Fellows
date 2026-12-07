@@ -81,6 +81,86 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<nav id="year-nav" aria-label="Jump to year"></nav>
+
+<style>
+#year-nav {
+  position: fixed;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 6px;
+  background: rgba(31, 58, 31, 0.9);
+  border-radius: 12px;
+}
+#year-nav button {
+  all: unset;
+  cursor: pointer;
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #e8f3e8;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+#year-nav button:hover { background: rgba(255, 255, 255, 0.2); }
+#year-nav button.active {
+  background: #8FBC8B;
+  color: #1f3a1f;
+  font-weight: bold;
+}
+/* keep page content from sliding under the bar */
+body { padding-right: 60px; }
+
+@media (max-width: 700px) {
+  #year-nav { display: none; }
+  body { padding-right: 0; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const nav = document.getElementById("year-nav");
+  const firstYear = 2011, lastYear = 2025;
+  const buttons = [];
+
+  function getSection(n) {
+    return document.querySelector(
+      '[data-focus-on="cr-sticky' + n + '"], [focus-on="cr-sticky' + n + '"]'
+    );
+  }
+
+  for (let n = 1; n <= lastYear - firstYear + 1; n++) {
+    const b = document.createElement("button");
+    b.textContent = firstYear + n - 1;
+    b.addEventListener("click", function () {
+      const el = getSection(n);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    nav.appendChild(b);
+    buttons.push(b);
+  }
+
+  // highlight the year whose section is closest to the middle of the screen
+  function updateActive() {
+    let best = -1, bestDist = Infinity;
+    for (let n = 1; n <= buttons.length; n++) {
+      const el = getSection(n);
+      if (!el) continue;
+      const r = el.getBoundingClientRect();
+      const dist = Math.abs(r.top + r.height / 2 - window.innerHeight / 2);
+      if (dist < bestDist) { bestDist = dist; best = n - 1; }
+    }
+    buttons.forEach((b, i) => b.classList.toggle("active", i === best));
+  }
+  window.addEventListener("scroll", updateActive, { passive: true });
+  updateActive();
+});
+</script>
 <div class="cr-section cr-column-screen center">
 <div class="narrative-col">
 <div class="trigger">
@@ -88,6 +168,22 @@ ul.task-list li input[type="checkbox"] {
 <h1 style="font-size: 80px !important; text-align: center !important; font-family: 'Impact', sans-serif !important;">
 MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 </h1>
+</div>
+</div>
+<div class="trigger">
+<div class="narrative">
+<style>
+.cr-section.fifty-fifty .cr-sticky img {
+  display: block;
+  max-width: 100%;
+  max-height: 30vh;
+  object-fit: contain;
+  margin: 0.75rem auto 0;
+}
+.cr-section.fifty-fifty .cr-sticky h3 {
+  margin-top: 0;
+}
+</style>
 </div>
 </div>
 </div>
@@ -114,6 +210,52 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 }
 </style>
 </div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<style>
+.cr-section.fifty-fifty {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  width: 100% !important;
+  max-width: 100% !important;
+  font-size: 1.1rem !important;
+  line-height: 1.5 !important;
+}
+</style>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<style>
+.cr-section.fifty-fifty {
+  background-color: #8FBC8B;
+}
+.cr-section.fifty-fifty .narrative-col,
+.cr-section.fifty-fifty .sticky-col-stack {
+  font-family: 'Gill Sans', sans-serif;
+  color: #1f3a1f;
+}
+.cr-section.fifty-fifty h3 {
+  font-family: 'Impact', sans-serif;
+  font-size: 60px;
+  font-weight: normal;
+  line-height: 1;
+}
+</style>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<style>
+.cr-section.fifty-fifty .narrative,
+.cr-section.fifty-fifty .narrative h3,
+.cr-section.fifty-fifty .cr-sticky,
+.cr-section.fifty-fifty .cr-sticky h3 {
+  color: #1f3a1f !important;
+}
+</style>
+</div>
+</div>
+<div class="quarto-layout-row">
 <div class="cr-section fifty-fifty cr-column-screen sidebar-left quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="narrative-col">
 <div class="trigger new-trigger" data-focus-on="cr-sticky1">
@@ -149,9 +291,9 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <h3 class="anchored" data-anchor-id="garden-2">Garden</h3>
 <p><strong><em>2013</em></strong></p>
 <ul>
-<li>Hosted its first ever Locavore Dinner this Sunday, September 22nd. This event is a fundraiser for the garden and will feature a wine and appetizer hour with live jazz followed by a four-course meal served at the garden and made with locally sourced ingredients.</li>
-<li>Hosted it first ever Zombie 5K, where runners can sign up to be either a human escaping the apocalypse, or one of many zombies there to ambush them. It was a cool, eerie day in downtown Lewisburg until all broke loose as the first of the runners experienced the wrath of the undead!</li>
-<li>Hosted its annual Lewisburg Community Garden Harvest Festival</li>
+<li>Hosted first ever Locavore Dinner - fundraiser that features a wine and appetizer hour with live jazz followed by a four-course meal made with locally sourced ingredients.</li>
+<li>Hosted first ever Zombie 5K, where runners can sign up to be either a human escaping the apocalypse, or one of many zombies there to ambush them.</li>
+<li>Hosted annual Lewisburg Community Garden Harvest Festival</li>
 <li>The garden donated produce to other local free meal programs and food banks.</li>
 </ul>
 </section>
@@ -176,7 +318,7 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <li>Harvested 2507 lbs of produce</li>
 <li>Estimated market value of produce harvested - $6243.79</li>
 <li>Total number of classes, programs and community organizations impacted – 20</li>
-<li>Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale. Total raised not available.</li>
+<li>Spring Plant Sale – More than 2,000 plant starts sold between a Bucknell-only pre-sale, and a community-wide sale.</li>
 <li>Locavore Dinner – 31 Bucknell faculty and staff, 20 community members. $3,900 raised (this included $1,750 raised through a raffle).</li>
 </ul>
 </section>
@@ -225,7 +367,11 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <div class="trigger new-trigger" data-focus-on="cr-sticky9">
 <section id="garden-8" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-8">Garden</h3>
-<p><strong><em>2019</em></strong> - Hosted a seed workshop and swap. Seeds are donated from Fedco, Hudson Valley Seeds, Baker’s Creek and Renee’s Garden Seeds. Lots of interesting varieties and main staples, too. - AmeriCorps members built a table-height raised garden bed for the Lewisburg Community Garden. Having this bed at the garden makes the LCG and gardening more accessible!</p>
+<p><strong><em>2019</em></strong></p>
+<ul>
+<li>Hosted a seed workshop and swap. Seeds are donated from Fedco, Hudson Valley Seeds, Baker’s Creek and Renee’s Garden Seeds.</li>
+<li>AmeriCorps members built a table-height raised garden bed for the Lewisburg Community Garden. Having this bed at the garden makes the LCG and gardening more accessible!</li>
+</ul>
 </section>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-sticky10">
@@ -234,7 +380,6 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <p><strong><em>2020</em></strong></p>
 <ul>
 <li>The Lewisburg Community Garden held an online plant sale fundraiser. All sales go directly to the Lewisburg Community Garden.</li>
-<li>Each year they grow fresh produce to donate into the local community and they hold educational opportunities related to growing your own food!</li>
 <li>Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.</li>
 </ul>
 </section>
@@ -242,31 +387,57 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <div class="trigger new-trigger" data-focus-on="cr-sticky11">
 <section id="garden-10" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-10">Garden</h3>
-<p><strong><em>2021</em></strong> - Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.</p>
+<p><strong><em>2021</em></strong></p>
+<ul>
+<li>Operations were halted due to Covid, however, the garden still actively worked to support the community from a distance.</li>
+</ul>
 </section>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-sticky12">
 <section id="garden-11" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-11">Garden</h3>
-<p><strong><em>2022</em></strong> “All of our broccoli, kale, and cabbage is getting such a good drink today!” insert picture</p>
+<p><strong><em>2022</em></strong></p>
+<ul>
+<li>Hosted annual Spring Plant Sale</li>
+<li>Held Community Garden Hours where community members could engage in hands-on learning about cultivation and agriculture, while helping fight food insecurity</li>
+</ul>
 </section>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-sticky13">
 <section id="garden-12" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-12">Garden</h3>
-<p><strong><em>2023</em></strong> insert picture</p>
+<p><strong><em>2023</em></strong></p>
+<p>-Hosted volunteer shifts where community members could engage with the farm</p>
 </section>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-sticky14">
 <section id="garden-13" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-13">Garden</h3>
-<p><strong><em>2024</em></strong> - Welcomed over 127 volunteers from the local community Hosted over 40 garden members, renting plots and growing their own food - Donated 1233 pounds of produce to the Union Snyder CAA Food Hub and directly to individuals - Taught and utilized organic growing practices - Hosted the Navigators, a family scouting group, twice during the season - Presented at the International Town &amp; Gown Association about building effective collaborations for food security - Collaborated with the Bucknell Lacrosse Team to redo our gravel pathway - Celebrated the end of the season with a community potluck dinner</p>
+<p><strong><em>2024</em></strong></p>
+<ul>
+<li>Welcomed over 127 volunteers from the local community Hosted over 40 garden members, renting plots and growing their own food</li>
+<li>Donated 1233 pounds of produce to the Union Snyder CAA Food Hub and directly to individuals</li>
+<li>Taught and utilized organic growing practices</li>
+<li>Hosted the Navigators, a family scouting group, twice during the season</li>
+<li>Presented at the International Town &amp; Gown Association about building effective collaborations for food security</li>
+<li>Collaborated with the Bucknell Lacrosse Team to redo our gravel pathway</li>
+<li>Celebrated the end of the season with a community potluck dinner</li>
+</ul>
 </section>
 </div>
 <div class="trigger new-trigger" data-focus-on="cr-sticky15">
 <section id="garden-14" class="level3 narrative">
 <h3 class="anchored" data-anchor-id="garden-14">Garden</h3>
-<p><strong><em>2025</em></strong> - Hosted first ever community garden tour, where participants visited local private and public gardens. 40 people helped raise $750. - Grew 1840 pounds of produce to share with the community through local food pantries. - Held 48 volunteer sessions and welcomed community members to learn and grow food together. - 10 new and 32 returning members that rented plots. - Built partnerships with Orontes, Yoder Barns, Weis, J &amp; L, Jordan Services LLC, and Lewisburg Neighborhoods. - Hosted 5 potlucks - Welcomes Secretary of Agriculture Russel and were featured in the daily item.</p>
+<p><strong><em>2025</em></strong></p>
+<ul>
+<li>Hosted first ever community garden tour, where participants visited local private and public gardens. 40 people helped raise $750.</li>
+<li>Grew 1840 pounds of produce to share with the community through local food pantries.</li>
+<li>Held 48 volunteer sessions and welcomed community members to learn and grow food together.</li>
+<li>10 new and 32 returning members that rented plots.</li>
+<li>Built partnerships with Orontes, Yoder Barns, Weis, J &amp; L, Jordan Services LLC, and Lewisburg Neighborhoods.</li>
+<li>Hosted 5 potlucks</li>
+<li>Welcomes Secretary of Agriculture Russel and were featured in the daily item.</li>
+</ul>
 </section>
 </div>
 </div>
@@ -342,7 +513,7 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <ul>
 <li>February: Five-acre parcel approved as a farm site.</li>
 <li>Spring/Summer: Jen Schneidman Partica hired full time as Farm and Garden Coordinator. Fields prepared and basic infrastructure established, including water lines, a tool shed, and walking paths.</li>
-<li>August: Began hosting student groups, orientation programs, and classes, with over 250 students using the farm in its first semester.</li>
+<li>August: Began hosting student groups, orientation programs, and classes, with over 250 students using the farm in its first semester. <img src="scrollytelling/jpg/farm-2018.jpg" class="img-fluid"></li>
 </ul>
 </section>
 </div>
@@ -358,37 +529,66 @@ MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE
 <div id="cr-sticky10" class="sticky">
 <section id="farm-9" class="level3">
 <h3 class="anchored" data-anchor-id="farm-9">Farm</h3>
-<p><strong><em>2020</em></strong> - Winter: Built the first hoophouse, “Slug,” in collaboration with an engineering student to support year-round cultivation. - Spring: Briefly paused farm operations due to COVID-19. - Summer: Established a labyrinth with the Office of Religious and Spiritual Life to promote reflection and connection to nature.</p>
+<p><strong><em>2020</em></strong></p>
+<ul>
+<li>Winter: Built the first hoophouse, “Snail”, in collaboration with an engineering student to support year-round cultivation.</li>
+<li>Spring: Briefly paused farm operations due to COVID-19.</li>
+<li>Summer: Established a labyrinth with the Office of Religious and Spiritual Life to promote reflection and connection to nature. <img src="scrollytelling/jpg/farm-2020-2.png" class="img-fluid"></li>
+</ul>
 </section>
 </div>
 <div id="cr-sticky11" class="sticky">
 <section id="farm-10" class="level3">
 <h3 class="anchored" data-anchor-id="farm-10">Farm</h3>
-<p><strong><em>2021</em></strong> - Expanded the orchard and food forest.</p>
+<p><strong><em>2021</em></strong></p>
+<ul>
+<li>Expanded the orchard and food forest. <img src="scrollytelling/jpg/farm-2021.jpg" class="img-fluid"></li>
+</ul>
 </section>
 </div>
 <div id="cr-sticky12" class="sticky">
 <section id="farm-11" class="level3">
 <h3 class="anchored" data-anchor-id="farm-11">Farm</h3>
-<p><strong><em>2022</em></strong> - February: Student farmers and the Farm &amp; Garden Manager presented research on composting, cover crops, and Indigenous farming methods at PASA’s Winter Conference. - Summer: Continued participation in PASA’s Soil Health Benchmark Study and began hosting the Diversified Vegetable Pre-Apprenticeship (DVP) program. - Fall: Co-hosted Ramp-Up with MSS, focusing on race, social justice in the food system, and connections to food and farming.</p>
+<p><strong><em>2022</em></strong></p>
+<ul>
+<li>February: Student farmers and the Farm &amp; Garden Manager presented research on composting, cover crops, and Indigenous farming methods at PASA’s Winter Conference.</li>
+<li>Summer: Continued participation in PASA’s Soil Health Benchmark Study and began hosting the Diversified Vegetable Pre-Apprenticeship (DVP) program.</li>
+<li>Fall: Co-hosted Ramp-Up with MSS, focusing on race, social justice in the food system, and connections to food and farming. <img src="scrollytelling/jpg/farm-2022.jpg" class="img-fluid"></li>
+</ul>
 </section>
 </div>
 <div id="cr-sticky13" class="sticky">
 <section id="farm-12" class="level3">
 <h3 class="anchored" data-anchor-id="farm-12">Farm</h3>
-<p><strong><em>2023</em></strong> - Spring: Launched an Earth Day celebration to engage students and celebrate the environment. - July: Bucknell Farm and Lewisburg Community Garden, which had always operated together, were officially established as one independent program reporting to the Associate Provost for Research and Creative Inquiry. - Fall: Began hosting Farm Tours during First Year Orientation, reaching at least 200 students. - Fall: Launched the Harvest Festival, featuring farm produce, berry picking, flower bouquets, and activities.</p>
+<p><strong><em>2023</em></strong></p>
+<ul>
+<li>Spring: Launched an Earth Day celebration to engage students and celebrate the environment.</li>
+<li>July: Bucknell Farm and Lewisburg Community Garden, which had always operated together, were officially established as one independent program reporting to the Associate Provost for Research and Creative Inquiry.</li>
+<li>Fall: Began hosting Farm Tours during First Year Orientation, reaching at least 200 students.</li>
+<li>Fall: Launched the Harvest Festival, featuring farm produce, berry picking, flower bouquets, and activities. <img src="scrollytelling/jpg/farm-2023.jpg" class="img-fluid"></li>
+</ul>
 </section>
 </div>
 <div id="cr-sticky14" class="sticky">
 <section id="farm-13" class="level3">
 <h3 class="anchored" data-anchor-id="farm-13">Farm</h3>
-<p><strong><em>2024</em></strong> - Summer: Continued the DVP program for its third year. By this time, 24 people had participated, and the first graduate was recognized at the 2024 PASA Conference. - October: Built the second passive greenhouse, “Snail,” tripling season-extension capacity and supporting winter and early-spring food production. - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation. - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.</p>
+<p><strong><em>2024</em></strong></p>
+<ul>
+<li>Summer: Continued the DVP program for its third year. By this time, 24 people had participated, and the first graduate was recognized at the 2024 PASA Conference.</li>
+<li>October: Built the second passive greenhouse, “Slug,” tripling season-extension capacity and supporting winter and early-spring food production.</li>
+<li>More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.</li>
+<li>More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation. <img src="scrollytelling/jpg/farm-2024.jpg" class="img-fluid"></li>
+</ul>
 </section>
 </div>
 <div id="cr-sticky15" class="sticky">
 <section id="farm-14" class="level3">
 <h3 class="anchored" data-anchor-id="farm-14">Farm</h3>
-<p><strong><em>2025</em></strong> - Spring: Following a major gift, the farm was renamed Morrow Farm and began its next phase of growth under a strategic plan and site design. - Fall: Established a You-Pick section offering seasonal vegetables, berries, and cut flowers to students and the community. These items are excluded from reported harvest totals.</p>
+<p><strong><em>2025</em></strong></p>
+<ul>
+<li>Spring: Following a major gift, the farm was renamed Morrow Farm and began its next phase of growth under a strategic plan and site design.</li>
+<li>Fall: Established a You-Pick section offering seasonal vegetables, berries, and cut flowers to students and the community. These items are excluded from reported harvest totals.</li>
+</ul>
 </section>
 </div>
 </div>
