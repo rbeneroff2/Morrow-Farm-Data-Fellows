@@ -1,5 +1,5 @@
 ---
-title: "Website"
+pagetitle: "Website"
 format:
   closeread-html:
     include-after-body:
