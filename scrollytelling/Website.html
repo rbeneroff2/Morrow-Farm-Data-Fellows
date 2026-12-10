@@ -636,6 +636,57 @@ Recognition at Regional PASA Conferences
 </div>
 </div>
 </div>
+<div class="cr-section cr-column-screen center">
+<div class="narrative-col">
+<div class="trigger new-trigger" data-focus-on="cr-both">
+<div class="narrative">
+<style>
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 24px; }
+.quote-card { position: relative; background: rgba(255,255,255,.55); border-radius: 16px; padding: 56px 24px 24px; border-left: 8px solid #2F4F2F; font-family: 'Gill Sans', sans-serif; color: #1f3a1f; font-size: 19px; line-height: 1.5; }
+.quote-card::before { content: "\201C"; position: absolute; top: 2px; left: 18px; font-family: 'Impact'; font-size: 90px; line-height: 1; color: #2F4F2F; opacity: .85; }
+.quote-card.wide { grid-column: 1 / -1; font-size: 22px; }
+.quote-leaf { text-align: center; font-size: 40px; margin-top: 28px; }
+</style>
+<div class="acad">
+<h2 class="anchored">
+Voices from the Farm
+</h2>
+<div class="sub">
+In their own words
+</div>
+<div class="quote-grid">
+<div class="quote-card wide">
+The community at the farm/garden is overwhelmingly positive, welcoming, and uplifting. The Morrow Farm clearly prioritizes the well-being of their staff and of their plants/crops above all else. When college life gets stressful and at times dejecting, the Morrow Farm provides me with great relief.
+</div>
+<div class="quote-card">
+The Morrow Farm has offered me incredible opportunities beyond the confines of campus life. For instance, for the past two years, I have attended the PASA Conference in Lancaster, PA where I learned a great deal about all things pertaining to sustainable agriculture!
+</div>
+<div class="quote-card">
+I wholeheartedly recommend student farming to others. The farm and garden are what I can only describe as <em>healthy</em> places. They offer meaningful work, cheerful community, and peaceful solitude all in one. Working at the edge of campus and at the edge of town, I’ve found places where I can step back from the academic grind and grow a different, freer side of myself.
+</div>
+<div class="quote-card">
+Absolutely! Working at the Morrow Farm is a wonderful opportunity to get outside even on days students are swamped with work. The Morrow Farm has helped me cultivate an effective work/life balance that has shaped my academic experience at Bucknell for the better.
+</div>
+<div class="quote-card">
+Supportive, friendly, comfortable. People are very kind, understanding, giving eachother both grace and constructive criticism when needed. Both staff an other students are extremely helpful to one another and always willing to share their experience and knowledge with others.
+</div>
+<div class="quote-card wide">
+One of the best community I have encountered. I never had that much fun being around these loving people.
+</div>
+</div>
+<div class="quote-leaf">
+🌱
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sticky-col">
+<div class="sticky-col-stack">
+
+</div>
+</div>
+</div>
 
 </main>
 <!-- /main column -->
@@ -1040,6 +1091,73 @@ Recognition at Regional PASA Conferences
   });
   </script>
 </div> <!-- /content -->
+<style>
+#sec-toggle { position: fixed; right: 14px; top: 50%; transform: translateY(-50%); z-index: 9999; font-family: 'Gill Sans', sans-serif; }
+#sec-toggle-btn { width: 48px; height: 48px; border-radius: 50%; border: none; cursor: pointer; background: #2F4F2F; color: #fff; font-size: 22px; line-height: 1; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
+#sec-toggle-btn:hover { background: #1f3a1f; }
+#sec-menu { position: absolute; right: 58px; top: 50%; transform: translateY(-50%); background: rgba(31,58,31,.95); border-radius: 14px; padding: 10px; display: none; flex-direction: column; gap: 2px; min-width: 200px; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+#sec-toggle.open #sec-menu { display: flex; }
+#sec-menu button { all: unset; cursor: pointer; color: #e8f3e8; font-size: 0.95rem; padding: 7px 12px; border-radius: 8px; }
+#sec-menu button:hover { background: rgba(255,255,255,.2); }
+#sec-menu button.active { background: #8FBC8B; color: #1f3a1f; font-weight: bold; }
+@media (max-width: 700px) { #sec-toggle { right: 8px; } #sec-menu { min-width: 170px; } }
+</style>
+<div id="sec-toggle">
+  <div id="sec-menu"></div>
+  <button id="sec-toggle-btn" aria-label="Toggle section menu" aria-expanded="false">☰</button>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const items = [
+    [0, "Home"],
+    [1, "Food Hub"],
+    [2, "Food Insecurity"],
+    [3, "Morrow Farm"],
+    [4, "Community Garden"],
+    [5, "Student Involvement"],
+    [7, "In the Classroom"],
+    [8, "Student Farmers"],
+    [9, "Summer Apprentices"],
+    [10, "Voices from the Farm"]
+  ];
+  const wrap = document.getElementById("sec-toggle");
+  const btn = document.getElementById("sec-toggle-btn");
+  const menu = document.getElementById("sec-menu");
+  const sections = document.querySelectorAll(".cr-section");
+  const buttons = [];
+  items.forEach(function (it) {
+    const target = sections[it[0]];
+    if (!target) return;
+    const b = document.createElement("button");
+    b.textContent = it[1];
+    b.addEventListener("click", function () {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      wrap.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+    menu.appendChild(b);
+    buttons.push({ b: b, el: target });
+  });
+  btn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    const open = wrap.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+  });
+  document.addEventListener("click", function (e) {
+    if (!wrap.contains(e.target)) wrap.classList.remove("open");
+  });
+  function updateActive() {
+    const mid = window.innerHeight / 2;
+    let current = 0;
+    buttons.forEach(function (x, i) {
+      if (x.el.getBoundingClientRect().top <= mid) current = i;
+    });
+    buttons.forEach(function (x, i) { x.b.classList.toggle("active", i === current); });
+  }
+  window.addEventListener("scroll", updateActive, { passive: true });
+  updateActive();
+});
+</script>
 
 
 

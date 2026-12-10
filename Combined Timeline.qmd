@@ -1,5 +1,5 @@
 ---
-title: "Combined Timeline"
+pagetitle: "Combined Timeline"
 format: closeread-html
 cr-style:
       section-background-color: "#8FBC8B"
@@ -8,6 +8,7 @@ cr-style:
 css: Wesite_Style.css
 
 ---
+
 ```{=html}
 <nav id="year-nav" aria-label="Jump to year"></nav>
 
@@ -92,26 +93,13 @@ document.addEventListener("DOMContentLoaded", function () {
 ```
 :::{.cr-section layout="center"}
 
+
 <div class="hero-header">
   <h1 style="font-size: 80px !important; text-align: center !important; font-family: 'Impact', sans-serif !important;">MORROW FARM & LEWISBURG COMMUNITY GARDEN SIDE-BY-SIDE TIMELINE</h1>
 </div>
 
-<style>
-.cr-section.fifty-fifty .cr-sticky img {
-  display: block;
-  max-width: 100%;
-  max-height: 30vh;
-  object-fit: contain;
-  margin: 0.75rem auto 0;
-}
-.cr-section.fifty-fifty .cr-sticky h3 {
-  margin-top: 0;
-}
-</style>
 :::
-:::{focus-on="cr-both"}
 
-::: {layout-ncol=2}
 
 
 
@@ -172,6 +160,26 @@ document.addEventListener("DOMContentLoaded", function () {
 </style>
 
 
+```{=html}
+<style>
+.cr-section.fifty-fifty .sticky-col-stack {
+  align-content: start !important;
+  align-items: start !important;
+  padding-top: 8vh;
+  box-sizing: border-box;
+}
+.cr-section.fifty-fifty .sticky-col-stack > .sticky {
+  align-self: start !important;
+  margin: 0 !important;
+  height: auto !important;
+}
+.cr-section.fifty-fifty .sticky img {
+  max-width: 100%;
+  max-height: 45vh;
+  object-fit: contain;
+}
+</style>
+```
 
 :::{.cr-section layout="sidebar-left" .fifty-fifty}
 
@@ -182,7 +190,12 @@ document.addEventListener("DOMContentLoaded", function () {
 - Bucknell’s Director of Civic Engagement Janice Butler and Jewish Chaplain Rabbi Serena Fujita applied to the President’s Interfaith Community Service Initiative and began developing a project to bring students, staff, faculty, and community members together.
 - Lewisburg Borough Council approved a 5 year agreement for the garden to be located at the corner of N. Water Street and Saint Anthony Street on the three vacant lots purchased by the federal flood reclamation dollars.
 - The group identified regional food insecurity as a focus and developed the idea for a community garden.
+
+![](scrollytelling/jpg/garden-2011.png)
+
 :::
+
+
 
 :::{focus-on="cr-sticky2"}
 ### Garden
@@ -221,7 +234,11 @@ document.addEventListener("DOMContentLoaded", function () {
 - Hosted 2nd Annual Locavore Dinner - an evening of entertainment, drinks and a four course locally produced meal. 
 - With the help of Cole's Hardware, a drip irrigation system was installed
 - Hosted a Planning and Planting workshop. Bucknell Biology professor Mark Spiro covered planning, planting, rotating, and season extension of one’s garden.
+
+![](scrollytelling/jpg/garden-2014.jpg)
+
 :::
+
 
 :::{focus-on="cr-sticky5"}
 
@@ -309,7 +326,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
 - Hosted annual Spring Plant Sale
 - Held Community Garden Hours where community members could engage in hands-on learning about cultivation and agriculture, while helping fight food insecurity
+
+![](scrollytelling/jpg/garden-2022.png)
+
 :::
+
 
 :::{focus-on="cr-sticky13"}
 
@@ -317,6 +338,9 @@ document.addEventListener("DOMContentLoaded", function () {
 ***2023***
 
 -Hosted volunteer shifts where community members could engage with the farm
+
+![](scrollytelling/jpg/garden-2023.jpg)
+
 :::
 
 :::{focus-on="cr-sticky14"}
@@ -346,6 +370,9 @@ Hosted over 40 garden members, renting plots and growing their own food
 - Built partnerships with Orontes, Yoder Barns, Weis, J & L, Jordan Services LLC, and Lewisburg Neighborhoods.
 - Hosted 5 potlucks
 - Welcomes Secretary of Agriculture Russel and were featured in the daily item.
+
+![](scrollytelling/jpg/garden-2025.jpg)
+
 :::
 
 :::{#cr-sticky1}
@@ -406,6 +433,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 - February: Five-acre parcel approved as a farm site.
 - Spring/Summer: Jen Schneidman Partica hired full time as Farm and Garden Coordinator. Fields prepared and basic infrastructure established, including water lines, a tool shed, and walking paths.
 - August: Began hosting student groups, orientation programs, and classes, with over 250 students using the farm in its first semester.
+
 ![](scrollytelling/jpg/farm-2018.jpg)
 
 :::
@@ -424,7 +452,8 @@ Hosted over 40 garden members, renting plots and growing their own food
 - Winter: Built the first hoophouse, “Snail”, in collaboration with an engineering student to support year-round cultivation.
 - Spring: Briefly paused farm operations due to COVID-19.
 - Summer: Established a labyrinth with the Office of Religious and Spiritual Life to promote reflection and connection to nature.
-![](scrollytelling/jpg/farm-2020-2.png)
+
+![](scrollytelling/jpg/farm-labyrinth.jpg)
 
 :::
 
@@ -433,6 +462,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 ***2021***
 
 - Expanded the orchard and food forest.
+
 ![](scrollytelling/jpg/farm-2021.jpg)
 
 :::
@@ -444,6 +474,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 - February: Student farmers and the Farm & Garden Manager presented research on composting, cover crops, and Indigenous farming methods at PASA’s Winter Conference.
 - Summer: Continued participation in PASA’s Soil Health Benchmark Study and began hosting the Diversified Vegetable Pre-Apprenticeship (DVP) program.
 - Fall: Co-hosted Ramp-Up with MSS, focusing on race, social justice in the food system, and connections to food and farming.
+
 ![](scrollytelling/jpg/farm-2022.jpg)
 
 :::
@@ -456,6 +487,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 - July: Bucknell Farm and Lewisburg Community Garden, which had always operated together, were officially established as one independent program reporting to the Associate Provost for Research and Creative Inquiry.
 - Fall: Began hosting Farm Tours during First Year Orientation, reaching at least 200 students.
 - Fall: Launched the Harvest Festival, featuring farm produce, berry picking, flower bouquets, and activities.
+
 ![](scrollytelling/jpg/farm-2023.jpg)
 
 :::
@@ -468,6 +500,7 @@ Hosted over 40 garden members, renting plots and growing their own food
 - October: Built the second passive greenhouse, “Slug,” tripling season-extension capacity and supporting winter and early-spring food production.
 - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
 - More than doubled the number of fruit trees to 70+ and expanded terracing to support rainwater irrigation.
+
 ![](scrollytelling/jpg/farm-2024.jpg)
 
 :::
@@ -478,6 +511,8 @@ Hosted over 40 garden members, renting plots and growing their own food
 
 - Spring: Following a major gift, the farm was renamed Morrow Farm and began its next phase of growth under a strategic plan and site design.
 - Fall: Established a You-Pick section offering seasonal vegetables, berries, and cut flowers to students and the community. These items are excluded from reported harvest totals.
+
+![](scrollytelling/jpg/farm-2025.jpg)
 
 :::
 :::

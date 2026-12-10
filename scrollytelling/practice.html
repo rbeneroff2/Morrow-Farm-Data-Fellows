@@ -72,6 +72,81 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<style>
+body { overflow-x: clip; }
+
+.cr-section:has(.hero-header) {
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.hero-header {
+  background-image:
+    linear-gradient(rgba(10, 25, 10, 0.4), rgba(10, 25, 10, 0.6)),
+    url("scrollytelling/jpg/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100vw;
+  margin-left: calc(50% - 50vw + 30px);
+  min-height: 100vh;
+  padding: 2rem 80px 2rem 2rem;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-inner { max-width: 900px; }
+
+.hero-kicker {
+  font-family: 'Gill Sans', sans-serif;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  color: #d9ecd6;
+  margin: 0 0 1rem;
+}
+
+.hero-header h1 {
+  font-family: 'Impact', sans-serif;
+  font-weight: normal;
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: #ffffff !important;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+  margin: 0;
+}
+
+.hero-header h1::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 4px;
+  background: #8FBC8B;
+  margin: 1.5rem auto 0;
+  border-radius: 2px;
+}
+
+.hero-sub {
+  font-family: 'Gill Sans', sans-serif;
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin: 1.25rem 0 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 700px) {
+  .hero-header {
+    margin-left: calc(50% - 50vw);
+    padding: 2rem 1rem;
+  }
+}
+</style>
 <nav id="year-nav" aria-label="Jump to year"></nav>
 
 <style>
@@ -154,13 +229,12 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <div class="cr-section cr-column-screen center">
 <div class="narrative-col">
-<div class="trigger" style="text-align: center; font-family: 'Impact', sans-serif; color: #2F4F2F;">
-<div class="narrative">
-<div style="font-size: 80px; line-height: 1;">
-MORROW FARM &amp; LEWISBURG COMMUNITY GARDEN
-</div>
-<div style="font-family: 'Gill Sans', sans-serif; font-size: 28px; margin-top: 16px; color: #1f3a1f;">
-Side-by-Side Historical Timeline
+<div class="trigger">
+<div class="hero-header narrative">
+<div class="hero-inner">
+<pre><code>&lt;p class="hero-kicker"&gt;Bucknell University&lt;/p&gt;
+&lt;h1&gt;Morrow Farm &amp;amp; Lewisburg Community Garden&lt;/h1&gt;
+&lt;p class="hero-sub"&gt;A side-by-side timeline, 2011 to 2025&lt;/p&gt;</code></pre>
 </div>
 </div>
 </div>
